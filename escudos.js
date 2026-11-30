@@ -71,7 +71,6 @@ const ESCUDOS = {
  "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001196159_EscudoFabrilFC_color.png": "img/escudos/00100_0001196159_EscudoFabrilFC_color.webp",
  "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001218414_Imagen_de_WhatsApp_2024_04_26_a_las_20.12.37_97ce5fe8.jpg": "img/escudos/00100_0001218414_Imagen_de_WhatsApp_2024_04_26_a_las_20_12_37_97ce5fe8.webp",
  "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001223589_CD_CIUDAD_TR_2.png": "img/escudos/00100_0001223589_CD_CIUDAD_TR_2.webp",
- "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001224529_CLUB_XESUITINAS__A_Corun__a___2_.png": "img/escudos/00100_0001224529_CLUB_XESUITINAS__A_Corun__a___2_.webp",
  "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001225589_EscFGF.jpg": "img/escudos/00100_0001225589_EscFGF.webp",
  "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001228447_escudo_zenit.jpg": "img/escudos/00100_0001228447_escudo_zenit.webp",
  "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001404224_WhatsApp_Image_2024_09_26_at_13.47.47.jpeg": "img/escudos/00100_0001404224_WhatsApp_Image_2024_09_26_at_13_47_47.webp",
