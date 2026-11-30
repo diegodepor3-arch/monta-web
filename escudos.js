@@ -79,7 +79,6 @@ const ESCUDOS = {
  "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001546559_IMG_20250120_WA0026.png": "img/escudos/00100_0001546559_IMG_20250120_WA0026.webp",
  "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001611037_escudo128.png": "img/escudos/00100_0001611037_escudo128.webp",
  "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001611104_Escudo_sin_fondo.png": "img/escudos/00100_0001611104_Escudo_sin_fondo.webp",
- "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001621171_ESCUDO_ACADEMIA_CORU_A.jpg": "img/escudos/00100_0001621171_ESCUDO_ACADEMIA_CORU_A.webp",
  "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001623837_RANSPARENTE.png": "img/escudos/00100_0001623837_RANSPARENTE.webp",
  "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001624274_ESCUDO.jpg": "img/escudos/00100_0001624274_ESCUDO.webp",
  "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001624693_Escudo_con_M__rgenes.jpg": "img/escudos/00100_0001624693_Escudo_con_M__rgenes.webp",
