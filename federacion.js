@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-04T17:00";
+const ACTUALIZADO = "2026-12-04T23:56";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -372,8 +372,8 @@ const EQUIPOS = [
    },
    {
     "jornada": 15,
-    "fecha": "2026-12-13",
-    "hora": "",
+    "fecha": "2026-12-12",
+    "hora": "17:30",
     "local": false,
     "rival": "ATLETICO ARTEIXO",
     "resultado": "",
@@ -1912,7 +1912,7 @@ const EQUIPOS = [
     }
    }
   },
-  "descargado": "2026-12-03T11:32"
+  "descargado": "2026-12-04T23:55"
  },
  {
   "id": "juvenil-a",
@@ -7741,7 +7741,7 @@ const EQUIPOS = [
    "Nicolás Caraballo Hernández": 21,
    "Alejandro Sánchez Gallego": 22
   },
-  "descargado": "2026-12-03T11:32"
+  "descargado": "2026-12-04T23:56"
  },
  {
   "id": "cadete-b",
@@ -12912,13 +12912,13 @@ const EQUIPOS = [
    },
    {
     "equipo": "OZA JUVENIL S.D. \"B\"",
-    "pts": 15,
-    "pj": 9,
-    "g": 5,
+    "pts": 18,
+    "pj": 10,
+    "g": 6,
     "e": 0,
     "p": 4,
-    "gf": 34,
-    "gc": 21,
+    "gf": 49,
+    "gc": 25,
     "propio": false
    },
    {
@@ -12957,12 +12957,12 @@ const EQUIPOS = [
    {
     "equipo": "SANTA MARIA DEL MAR",
     "pts": 9,
-    "pj": 9,
+    "pj": 10,
     "g": 3,
     "e": 0,
-    "p": 6,
-    "gf": 22,
-    "gc": 38,
+    "p": 7,
+    "gf": 26,
+    "gc": 53,
     "propio": false
    },
    {
@@ -13865,7 +13865,7 @@ const EQUIPOS = [
    "Lucas García Aldao": 23,
    "Martiño Moar Moscoso": 24
   },
-  "descargado": "2026-12-02T08:59"
+  "descargado": "2026-12-04T23:54"
  },
  {
   "id": "infantil-d",
@@ -14148,7 +14148,7 @@ const EQUIPOS = [
     "local": true,
     "rival": "ONCE CABALLEROS C.F \"C\"",
     "resultado": "",
-    "campo": "Dani Mallo (Cambre)"
+    "campo": "San Pedro de Visma 1"
    },
    {
     "jornada": 11,
@@ -14304,14 +14304,14 @@ const EQUIPOS = [
    "CORUÑA ARBOCO C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001103292_escudo_rfgf.jpg",
    "ATLÉTICO CORUÑA MONTAÑEROS C.F. \"D\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000889647_AtleticoCorunaMonta.png",
    "ONCE CABALLEROS C.F \"C\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000601679_ONCECAB.jpg",
-   "SPORTING CAMBRE \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000801589_ESCUDO_ESPORTING_CAMBRE.jpg",
-   "ATLETICO SAN PEDRO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000808127_San_Pedro.jpg",
    "CLUB ROSALÍA MERA \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001008004_ROSALIA_MERA_ESCUDO_GRANDE.jpg",
    "C. D. CALASANZ \"D\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001120003_escudo_calasanz.jpg",
    "COLEGIO LICEO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000798377_Logo_Liceo_FONDO_BLANCO_sin_margen.jpg",
    "UNION CAMPESTRE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000645928_escudo_grande_(1).jpg",
    "ESCUELA DE FUTBOL ZENIT": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001228447_escudo_zenit.jpg",
-   "RELÁMPAGO S. D. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000894509_Escudo.PNG"
+   "RELÁMPAGO S. D. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000894509_Escudo.PNG",
+   "SPORTING CAMBRE \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000801589_ESCUDO_ESPORTING_CAMBRE.jpg",
+   "ATLETICO SAN PEDRO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000808127_San_Pedro.jpg"
   },
   "actas": {
    "1": {
@@ -14818,7 +14818,7 @@ const EQUIPOS = [
    "Xalo Bendaña Castro": 20,
    "Iván Pena Barriga": 21
   },
-  "descargado": "2026-12-02T08:59"
+  "descargado": "2026-12-04T23:55"
  },
  {
   "id": "alevin-a",
@@ -19976,7 +19976,7 @@ const EQUIPOS = [
    "Enzo Martínez Ávila": 11,
    "Raphael De Araujo Lima": 14
   },
-  "descargado": "2026-12-03T11:31"
+  "descargado": "2026-12-04T23:55"
  },
  {
   "id": "prebenjamin-b",
@@ -20578,7 +20578,7 @@ const EQUIPOS = [
    "Raphael De Araujo Lima": 13,
    "Miguel Ángel Ossa Briceño": 14
   },
-  "descargado": "2026-12-03T11:31"
+  "descargado": "2026-12-04T23:55"
  },
  {
   "id": "alevin-acea",
