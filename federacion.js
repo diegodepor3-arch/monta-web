@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-04T23:56";
+const ACTUALIZADO = "2026-12-05T07:42";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -1957,13 +1957,13 @@ const EQUIPOS = [
   "clasificacion": [
    {
     "equipo": "R.C. CELTA \"B\"",
-    "pts": 35,
-    "pj": 13,
-    "g": 11,
+    "pts": 38,
+    "pj": 14,
+    "g": 12,
     "e": 2,
     "p": 0,
-    "gf": 37,
-    "gc": 9,
+    "gf": 41,
+    "gc": 11,
     "propio": false
    },
    {
@@ -1979,10 +1979,10 @@ const EQUIPOS = [
    },
    {
     "equipo": "E.D. XUVENTUDE OROSO",
-    "pts": 29,
-    "pj": 13,
+    "pts": 30,
+    "pj": 14,
     "g": 9,
-    "e": 2,
+    "e": 3,
     "p": 2,
     "gf": 34,
     "gc": 14,
@@ -2035,12 +2035,12 @@ const EQUIPOS = [
    {
     "equipo": "CORUXO F.C.",
     "pts": 19,
-    "pj": 13,
+    "pj": 14,
     "g": 4,
     "e": 7,
-    "p": 2,
-    "gf": 20,
-    "gc": 21,
+    "p": 3,
+    "gf": 22,
+    "gc": 25,
     "propio": false
    },
    {
@@ -2055,6 +2055,17 @@ const EQUIPOS = [
     "propio": true
    },
    {
+    "equipo": "U.D. OURENSE",
+    "pts": 18,
+    "pj": 14,
+    "g": 4,
+    "e": 6,
+    "p": 4,
+    "gf": 20,
+    "gc": 18,
+    "propio": false
+   },
+   {
     "equipo": "C.D. CHOCO",
     "pts": 18,
     "pj": 13,
@@ -2063,17 +2074,6 @@ const EQUIPOS = [
     "p": 5,
     "gf": 17,
     "gc": 16,
-    "propio": false
-   },
-   {
-    "equipo": "U.D. OURENSE",
-    "pts": 17,
-    "pj": 13,
-    "g": 4,
-    "e": 5,
-    "p": 4,
-    "gf": 20,
-    "gc": 18,
     "propio": false
    },
    {
@@ -3644,7 +3644,7 @@ const EQUIPOS = [
    "Javier Neira Arévalo": 24,
    "Daniel Graña Rodríguez": 25
   },
-  "descargado": "2026-12-04T07:53"
+  "descargado": "2026-12-05T07:41"
  },
  {
   "id": "juvenil-b",
@@ -5082,7 +5082,7 @@ const EQUIPOS = [
    "Sebastián Andrés Balza Aguilera": 22,
    "Roi Lago Suárez": 23
   },
-  "descargado": "2026-12-04T07:54"
+  "descargado": "2026-12-05T07:42"
  },
  {
   "id": "juvenil-c",
@@ -12794,7 +12794,7 @@ const EQUIPOS = [
    "Pablo Piñón Arévalo": 21,
    "Alejandro Ramil Vázquez": 22
   },
-  "descargado": "2026-12-04T07:54"
+  "descargado": "2026-12-05T07:42"
  },
  {
   "id": "infantil-c",
@@ -14851,13 +14851,13 @@ const EQUIPOS = [
   "clasificacion": [
    {
     "equipo": "R.C. DEPORTIVO SAD",
-    "pts": 33,
-    "pj": 11,
-    "g": 11,
+    "pts": 36,
+    "pj": 12,
+    "g": 12,
     "e": 0,
     "p": 0,
-    "gf": 103,
-    "gc": 2,
+    "gf": 107,
+    "gc": 3,
     "propio": false
    },
    {
@@ -14885,12 +14885,12 @@ const EQUIPOS = [
    {
     "equipo": "FABRIL F.C.",
     "pts": 25,
-    "pj": 11,
+    "pj": 12,
     "g": 8,
     "e": 1,
-    "p": 2,
-    "gf": 71,
-    "gc": 18,
+    "p": 3,
+    "gf": 72,
+    "gc": 22,
     "propio": false
    },
    {
@@ -15770,7 +15770,7 @@ const EQUIPOS = [
    "Sebastián López Ganem": 17,
    "Izan Pose Seijas": 14
   },
-  "descargado": "2026-12-03T11:32"
+  "descargado": "2026-12-05T07:41"
  },
  {
   "id": "alevin-b",
@@ -16403,7 +16403,7 @@ const EQUIPOS = [
    "Gael Zapata Grandal": 16,
    "Fabio Gundín Candia": 17
   },
-  "descargado": "2026-12-03T11:33"
+  "descargado": "2026-12-05T07:41"
  },
  {
   "id": "alevin-c",
@@ -17039,7 +17039,7 @@ const EQUIPOS = [
    "Enzo Martínez Díaz": 12,
    "Daniel Castellanos Gil": 13
   },
-  "descargado": "2026-12-04T07:54"
+  "descargado": "2026-12-05T07:42"
  },
  {
   "id": "benjamin-a",
