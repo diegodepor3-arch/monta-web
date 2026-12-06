@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-06T13:28";
+const ACTUALIZADO = "2026-12-06T21:53";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -5082,7 +5082,7 @@ const EQUIPOS = [
    "Sebastián Andrés Balza Aguilera": 22,
    "Roi Lago Suárez": 23
   },
-  "descargado": "2026-12-05T07:42"
+  "descargado": "2026-12-06T21:51"
  },
  {
   "id": "juvenil-c",
@@ -8145,7 +8145,7 @@ const EQUIPOS = [
    {
     "jornada": 12,
     "fecha": "2026-12-12",
-    "hora": "11:30",
+    "hora": "16:00",
     "local": false,
     "rival": "SDC ORDENES",
     "resultado": "",
@@ -9260,7 +9260,7 @@ const EQUIPOS = [
    "Gabriel Mosquera Lema": 19,
    "Rubén García Viñán": 20
   },
-  "descargado": "2026-12-05T17:12"
+  "descargado": "2026-12-06T21:52"
  },
  {
   "id": "cadete-c",
@@ -10645,7 +10645,7 @@ const EQUIPOS = [
    "David Insua Cambeiro": 23,
    "Valentín Seijo Abeledo": 24
   },
-  "descargado": "2026-12-05T17:12"
+  "descargado": "2026-12-06T21:52"
  },
  {
   "id": "infantil-a",
@@ -11873,6 +11873,17 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "BETANZOS C.F.",
+    "pts": 18,
+    "pj": 11,
+    "g": 5,
+    "e": 3,
+    "p": 3,
+    "gf": 29,
+    "gc": 20,
+    "propio": false
+   },
+   {
     "equipo": "ATLETICO SAN PEDRO",
     "pts": 18,
     "pj": 11,
@@ -11892,17 +11903,6 @@ const EQUIPOS = [
     "p": 4,
     "gf": 25,
     "gc": 21,
-    "propio": false
-   },
-   {
-    "equipo": "BETANZOS C.F.",
-    "pts": 15,
-    "pj": 10,
-    "g": 4,
-    "e": 3,
-    "p": 3,
-    "gf": 24,
-    "gc": 20,
     "propio": false
    },
    {
@@ -11974,12 +11974,12 @@ const EQUIPOS = [
    {
     "equipo": "U.D. PAIOSACO- H. AÑON",
     "pts": 0,
-    "pj": 10,
+    "pj": 11,
     "g": 0,
     "e": 0,
-    "p": 10,
+    "p": 11,
     "gf": 6,
-    "gc": 59,
+    "gc": 64,
     "propio": false
    }
   ],
@@ -12882,7 +12882,7 @@ const EQUIPOS = [
    "Pablo Piñón Arévalo": 21,
    "Alejandro Ramil Vázquez": 22
   },
-  "descargado": "2026-12-05T07:42"
+  "descargado": "2026-12-06T21:51"
  },
  {
   "id": "infantil-c",
@@ -17166,7 +17166,7 @@ const EQUIPOS = [
    "Enzo Martínez Díaz": 12,
    "Daniel Castellanos Gil": 13
   },
-  "descargado": "2026-12-05T07:42"
+  "descargado": "2026-12-06T21:52"
  },
  {
   "id": "benjamin-a",
@@ -18142,7 +18142,7 @@ const EQUIPOS = [
    "Manuel Aydillo González": 16,
    "Óscar Aydillo González": 17
   },
-  "descargado": "2026-12-05T17:12"
+  "descargado": "2026-12-06T21:53"
  },
  {
   "id": "benjamin-c",
