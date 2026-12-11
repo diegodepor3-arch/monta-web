@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-10T06:52";
+const ACTUALIZADO = "2026-12-11T00:08";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -2001,7 +2001,7 @@ const EQUIPOS = [
     }
    }
   },
-  "descargado": "2026-12-09T02:35"
+  "descargado": "2026-12-11T00:07"
  },
  {
   "id": "juvenil-a",
@@ -6498,7 +6498,7 @@ const EQUIPOS = [
    "Elaji Ka Lobón": 18,
    "Pedro Antón Costas": 21
   },
-  "descargado": "2026-12-09T02:36"
+  "descargado": "2026-12-11T00:08"
  },
  {
   "id": "cadete-a",
@@ -18318,7 +18318,7 @@ const EQUIPOS = [
    "Manuel Aydillo González": 16,
    "Óscar Aydillo González": 17
   },
-  "descargado": "2026-12-08T16:41"
+  "descargado": "2026-12-11T00:07"
  },
  {
   "id": "benjamin-c",
@@ -18934,7 +18934,7 @@ const EQUIPOS = [
    "Alan Díaz López": 4,
    "Noah Rawson-Higgins González": 16
   },
-  "descargado": "2026-12-08T16:42"
+  "descargado": "2026-12-11T00:07"
  },
  {
   "id": "benjamin-b",
@@ -19545,7 +19545,7 @@ const EQUIPOS = [
    "Sergio Rama Pena": 15,
    "Mateo Teijido Ceniceros": 13
   },
-  "descargado": "2026-12-09T02:36"
+  "descargado": "2026-12-11T00:08"
  },
  {
   "id": "prebenjamin-a",
@@ -21239,7 +21239,7 @@ const EQUIPOS = [
    {
     "jornada": 13,
     "fecha": "2026-12-12",
-    "hora": "",
+    "hora": "10:00",
     "local": true,
     "rival": "SPORTING CAMBRE",
     "resultado": "",
@@ -21247,8 +21247,8 @@ const EQUIPOS = [
    },
    {
     "jornada": 14,
-    "fecha": "2026-12-19",
-    "hora": "",
+    "fecha": "2026-12-17",
+    "hora": "18:30",
     "local": false,
     "rival": "ATL. CORUÑA MONTAÑEROS C.F.",
     "resultado": "",
@@ -21408,10 +21408,10 @@ const EQUIPOS = [
   "competicion": "Alevin F-7 - Primera Futgal · A Coruña | Grupo Unico",
   "urlClasificacion": "https://www.futgal.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=26991572&codcompeticion=26991566",
   "escudos": {
-   "S. D. ACEA DE AMA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001546559_IMG_20250120_WA0026.png",
-   "SPORTING CAMBRE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000801589_ESCUDO_ESPORTING_CAMBRE.jpg",
    "SAN TIRSO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000916862_ESCUDO_20_21.jpg",
    "FABRIL F.C.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001196159_EscudoFabrilFC_color.png",
+   "S. D. ACEA DE AMA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001546559_IMG_20250120_WA0026.png",
+   "SPORTING CAMBRE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000801589_ESCUDO_ESPORTING_CAMBRE.jpg",
    "U.D. CARRAL": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001484347_Carral.jpg",
    "SANTA CRUZ C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000901695_EscudoSantaExpandido_002.jpg",
    "ATLETICO ARTEIXO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001414249_Escudo_Arteixo.png",
@@ -21912,6 +21912,6 @@ const EQUIPOS = [
    "Leo Estraviz López": 12,
    "Antón Fernández López": 15
   },
-  "descargado": "2026-12-09T02:36"
+  "descargado": "2026-12-11T00:08"
  }
 ];
