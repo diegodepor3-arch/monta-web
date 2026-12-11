@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-11T00:08";
+const ACTUALIZADO = "2026-12-11T15:01";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -3820,7 +3820,7 @@ const EQUIPOS = [
    "Borja Nicolás Pena Alvarado": 25,
    "Daniel Graña Rodríguez": 26
   },
-  "descargado": "2026-12-09T16:37"
+  "descargado": "2026-12-11T15:00"
  },
  {
   "id": "juvenil-b",
@@ -8005,7 +8005,7 @@ const EQUIPOS = [
    "Nicolás Caraballo Hernández": 21,
    "Alejandro Sánchez Gallego": 22
   },
-  "descargado": "2026-12-09T02:37"
+  "descargado": "2026-12-11T15:00"
  },
  {
   "id": "cadete-b",
@@ -14129,7 +14129,7 @@ const EQUIPOS = [
    "Lucas García Aldao": 23,
    "Martiño Moar Moscoso": 24
   },
-  "descargado": "2026-12-09T02:37"
+  "descargado": "2026-12-11T15:00"
  },
  {
   "id": "infantil-d",
@@ -14139,6 +14139,7 @@ const EQUIPOS = [
   "liga": "3ª Futgal Infantil",
   "urlFederacion": "https://www.futgal.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=27230871",
   "plantilla": [
+   "Logan Francesco Albertoletti Ortega",
    "Noel Alcaraz García",
    "Xalo Bendaña Castro",
    "Lucas Bouzada Varela",
@@ -15082,7 +15083,7 @@ const EQUIPOS = [
    "Xalo Bendaña Castro": 20,
    "Iván Pena Barriga": 21
   },
-  "descargado": "2026-12-09T16:37"
+  "descargado": "2026-12-11T15:01"
  },
  {
   "id": "alevin-a",
@@ -20316,7 +20317,7 @@ const EQUIPOS = [
    "Enzo Martínez Ávila": 11,
    "Raphael De Araujo Lima": 14
   },
-  "descargado": "2026-12-09T16:37"
+  "descargado": "2026-12-11T15:01"
  },
  {
   "id": "prebenjamin-b",
@@ -20918,7 +20919,7 @@ const EQUIPOS = [
    "Raphael De Araujo Lima": 13,
    "Miguel Ángel Ossa Briceño": 14
   },
-  "descargado": "2026-12-09T16:37"
+  "descargado": "2026-12-11T15:01"
  },
  {
   "id": "alevin-acea",
