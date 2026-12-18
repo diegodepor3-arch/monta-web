@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-17T23:38";
+const ACTUALIZADO = "2026-12-18T11:25";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -2095,7 +2095,7 @@ const EQUIPOS = [
     }
    }
   },
-  "descargado": "2026-12-17T00:57"
+  "descargado": "2026-12-18T11:24"
  },
  {
   "id": "juvenil-a",
@@ -11862,6 +11862,8 @@ const EQUIPOS = [
   "competicion": "Infantil - División De Honor · Grupo Único",
   "urlClasificacion": "https://www.futgal.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=26991095&codcompeticion=26991094",
   "escudos": {
+   "R.C. CELTA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000628703_RC_Celta.jpg",
+   "CIDADE DE RIBEIRA C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000932504_Escudo_Cidade_de_Ribeira_bis.jpg",
    "SAN TIRSO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000916862_ESCUDO_20_21.jpg",
    "PONTEVEDRA C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001003273_pontevedra_plano.jpg",
    "E.D. XUVENTUDE OROSO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0012023275_ESCUDOS_EDXO_2.png",
@@ -11870,8 +11872,6 @@ const EQUIPOS = [
    "U.D. OURENSE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000029838_Escudo_Union_Deportiva_Ourense.jpg",
    "C.D. CALASANZ": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001120003_escudo_calasanz.jpg",
    "C.D. CONXO SANTIAGO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000727207_ESCUDO_CD_CONXO_SANTIAGO.jpg",
-   "R.C. CELTA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000628703_RC_Celta.jpg",
-   "CIDADE DE RIBEIRA C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000932504_Escudo_Cidade_de_Ribeira_bis.jpg",
    "A.J. LÉREZ": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001793709_Logo_Juve_Imagen__1_.jpg",
    "URAL ESPAÑOL C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000891301_ESCUDO_URAL_B.jpg",
    "PABELLON OURENSE C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000905211_IMG_20200628_WA0014.jpg",
@@ -12548,7 +12548,7 @@ const EQUIPOS = [
    "Jacobo Rodríguez Canedo": 22,
    "Adrián Ríos Naya": 23
   },
-  "descargado": "2026-12-17T00:57"
+  "descargado": "2026-12-18T11:24"
  },
  {
   "id": "infantil-b",
@@ -17549,7 +17549,7 @@ const EQUIPOS = [
    "Gael Zapata Grandal": 16,
    "Fabio Gundín Candia": 17
   },
-  "descargado": "2026-12-17T00:57"
+  "descargado": "2026-12-18T11:25"
  },
  {
   "id": "alevin-c",
@@ -18185,7 +18185,7 @@ const EQUIPOS = [
    "Enzo Martínez Díaz": 12,
    "Daniel Castellanos Gil": 13
   },
-  "descargado": "2026-12-17T07:16"
+  "descargado": "2026-12-18T11:25"
  },
  {
   "id": "benjamin-a",
@@ -18314,13 +18314,13 @@ const EQUIPOS = [
    },
    {
     "equipo": "SANTA MARIA DEL MAR",
-    "pts": 13,
-    "pj": 13,
-    "g": 4,
+    "pts": 16,
+    "pj": 14,
+    "g": 5,
     "e": 1,
     "p": 8,
-    "gf": 29,
-    "gc": 60,
+    "gf": 33,
+    "gc": 63,
     "propio": false
    },
    {
@@ -18370,12 +18370,12 @@ const EQUIPOS = [
    {
     "equipo": "SADA C.F.",
     "pts": 7,
-    "pj": 13,
+    "pj": 14,
     "g": 2,
     "e": 1,
-    "p": 10,
-    "gf": 35,
-    "gc": 81,
+    "p": 11,
+    "gf": 38,
+    "gc": 85,
     "propio": false
    },
    {
@@ -19200,7 +19200,7 @@ const EQUIPOS = [
    "Manuel Aydillo González": 16,
    "Óscar Aydillo González": 17
   },
-  "descargado": "2026-12-17T07:16"
+  "descargado": "2026-12-18T11:25"
  },
  {
   "id": "benjamin-c",
@@ -19816,7 +19816,7 @@ const EQUIPOS = [
    "Alan Díaz López": 4,
    "Noah Rawson-Higgins González": 16
   },
-  "descargado": "2026-12-17T07:16"
+  "descargado": "2026-12-18T11:25"
  },
  {
   "id": "benjamin-b",
