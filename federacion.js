@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-18T17:43";
+const ACTUALIZADO = "2026-12-18T21:58";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -5489,7 +5489,7 @@ const EQUIPOS = [
    "Sebastián Andrés Balza Aguilera": 22,
    "Roi Lago Suárez": 23
   },
-  "descargado": "2026-12-17T14:26"
+  "descargado": "2026-12-18T21:57"
  },
  {
   "id": "juvenil-c",
@@ -9910,7 +9910,7 @@ const EQUIPOS = [
    "Mauro Becerra Pérez": 21,
    "Rubén García Viñán": 22
   },
-  "descargado": "2026-12-17T23:37"
+  "descargado": "2026-12-18T21:58"
  },
  {
   "id": "cadete-c",
@@ -15846,7 +15846,7 @@ const EQUIPOS = [
    "Xalo Bendaña Castro": 21,
    "Iván Pena Barriga": 22
   },
-  "descargado": "2026-12-17T14:26"
+  "descargado": "2026-12-18T21:57"
  },
  {
   "id": "alevin-a",
@@ -20859,10 +20859,10 @@ const EQUIPOS = [
    "SANTA MARIA DEL MAR": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001611104_Escudo_sin_fondo.png",
    "URAL ESPAÑOL C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000891301_ESCUDO_URAL_B.jpg",
    "SANTA CRUZ C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000901695_EscudoSantaExpandido_002.jpg",
-   "C.D. CALASANZ": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001120003_escudo_calasanz.jpg",
-   "OZA JUVENIL S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000734970_00100_0000629374_Untitled_-_1.jpg",
    "SPORTING CORUÑES": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000801946_escudo-4154.jpg",
-   "ATL. CORUÑA MONTAÑEROS C.F": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000889647_AtleticoCorunaMonta.png"
+   "ATL. CORUÑA MONTAÑEROS C.F": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000889647_AtleticoCorunaMonta.png",
+   "C.D. CALASANZ": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001120003_escudo_calasanz.jpg",
+   "OZA JUVENIL S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000734970_00100_0000629374_Untitled_-_1.jpg"
   },
   "actas": {
    "1": {
@@ -21238,7 +21238,7 @@ const EQUIPOS = [
    "Enzo Martínez Ávila": 11,
    "Raphael De Araujo Lima": 14
   },
-  "descargado": "2026-12-17T14:26"
+  "descargado": "2026-12-18T21:58"
  },
  {
   "id": "prebenjamin-b",
@@ -21885,12 +21885,12 @@ const EQUIPOS = [
    },
    {
     "equipo": "ATL. CORUÑA MONTAÑEROS C.F.",
-    "pts": 36,
-    "pj": 13,
-    "g": 12,
+    "pts": 39,
+    "pj": 14,
+    "g": 13,
     "e": 0,
     "p": 1,
-    "gf": 57,
+    "gf": 60,
     "gc": 16,
     "propio": false
    },
@@ -21928,17 +21928,6 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "S. D. ACEA DE AMA",
-    "pts": 24,
-    "pj": 13,
-    "g": 7,
-    "e": 3,
-    "p": 3,
-    "gf": 35,
-    "gc": 32,
-    "propio": true
-   },
-   {
     "equipo": "C. D. CALASANZ",
     "pts": 23,
     "pj": 13,
@@ -21948,6 +21937,17 @@ const EQUIPOS = [
     "gf": 59,
     "gc": 21,
     "propio": false
+   },
+   {
+    "equipo": "S. D. ACEA DE AMA",
+    "pts": 24,
+    "pj": 14,
+    "g": 7,
+    "e": 3,
+    "p": 4,
+    "gf": 35,
+    "gc": 35,
+    "propio": true
    },
    {
     "equipo": "E.D. LUIS CALVO SANZ",
@@ -22173,8 +22173,8 @@ const EQUIPOS = [
     "hora": "18:30",
     "local": false,
     "rival": "ATL. CORUÑA MONTAÑEROS C.F.",
-    "resultado": "",
-    "campo": "Campo de Fútbol Universidad Laboral"
+    "resultado": "3-0",
+    "campo": ""
    },
    {
     "jornada": 15,
@@ -22183,7 +22183,7 @@ const EQUIPOS = [
     "local": true,
     "rival": "SADA C.F.",
     "resultado": "",
-    "campo": ""
+    "campo": "Campo de Fútbol Universidad Laboral"
    },
    {
     "jornada": 16,
@@ -22330,22 +22330,22 @@ const EQUIPOS = [
   "competicion": "Alevin F-7 - Primera Futgal · A Coruña | Grupo Unico",
   "urlClasificacion": "https://www.futgal.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=26991572&codcompeticion=26991566",
   "escudos": {
+   "SPORTING CAMBRE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000801589_ESCUDO_ESPORTING_CAMBRE.jpg",
    "ATL. CORUÑA MONTAÑEROS C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000889647_AtleticoCorunaMonta.png",
    "S. D. ACEA DE AMA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001546559_IMG_20250120_WA0026.png",
+   "SADA C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000931604_Sada_CF_escudo_FUTGAL.png",
+   "ATLETICO ARTEIXO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001414249_Escudo_Arteixo.png",
+   "VICTORIA C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000004135_victoriacfblanco.jpg",
+   "URAL ESPAÑOL C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000891301_ESCUDO_URAL_B.jpg",
    "ORILLAMAR S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000941018_ESCUDO_OFICIAL_ORILLAMAR_SD_PRINCIPAL.jpg",
    "C. D. CALASANZ": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001120003_escudo_calasanz.jpg",
    "FABRIL F.C.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001196159_EscudoFabrilFC_color.png",
    "OZA JUVENIL S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000734970_00100_0000629374_Untitled_-_1.jpg",
-   "SADA C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000931604_Sada_CF_escudo_FUTGAL.png",
-   "ATLETICO ARTEIXO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001414249_Escudo_Arteixo.png",
-   "U.D. CARRAL": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001484347_Carral.jpg",
-   "SPORTING CAMBRE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000801589_ESCUDO_ESPORTING_CAMBRE.jpg",
-   "SANTA CRUZ C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000901695_EscudoSantaExpandido_002.jpg",
-   "R.C. DEPORTIVO SAD": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001196017_ESCUDO_DEPOR.png",
    "E.D. LUIS CALVO SANZ": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001004731_LOGO_ALTA_RES_ESCOLAS_CALVO.jpg",
    "SAN TIRSO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000916862_ESCUDO_20_21.jpg",
-   "VICTORIA C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000004135_victoriacfblanco.jpg",
-   "URAL ESPAÑOL C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000891301_ESCUDO_URAL_B.jpg"
+   "SANTA CRUZ C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000901695_EscudoSantaExpandido_002.jpg",
+   "R.C. DEPORTIVO SAD": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001196017_ESCUDO_DEPOR.png",
+   "U.D. CARRAL": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001484347_Carral.jpg"
   },
   "actas": {
    "5": {
@@ -22854,6 +22854,45 @@ const EQUIPOS = [
     "c": [],
     "rm": {},
     "id": "1486639"
+   },
+   "14": {
+    "t": [
+     "Xabi Bregua Piñeiro",
+     "David Tardio Lastra",
+     "Enzo Rodríguez Muiños",
+     "Leo Bocigas Fernández",
+     "Juanfra Fraga Caro",
+     "Leo Estraviz López",
+     "Asier González Liñayo"
+    ],
+    "s": [
+     "Martín Pérez Bra",
+     "Raul Sepúlveda Domínguez",
+     "Antón Fernández López",
+     "Elhadji Ousmane Faye Ba",
+     "Christian Rodrigues Bratti"
+    ],
+    "e": [],
+    "g": {},
+    "a": [],
+    "r": [],
+    "d": {
+     "Xabi Bregua Piñeiro": 13,
+     "David Tardio Lastra": 6,
+     "Enzo Rodríguez Muiños": 8,
+     "Leo Bocigas Fernández": 10,
+     "Juanfra Fraga Caro": 11,
+     "Leo Estraviz López": 14,
+     "Asier González Liñayo": 15,
+     "Martín Pérez Bra": 3,
+     "Raul Sepúlveda Domínguez": 9,
+     "Antón Fernández López": 12,
+     "Elhadji Ousmane Faye Ba": 16,
+     "Christian Rodrigues Bratti": 17
+    },
+    "c": [],
+    "rm": {},
+    "id": "1486648"
    }
   },
   "dorsales": {
@@ -22868,11 +22907,11 @@ const EQUIPOS = [
    "Asier González Liñayo": 7,
    "Xabi Bregua Piñeiro": 13,
    "Christian Rodrigues Bratti": 17,
-   "Leo Rivas Rey": 14,
    "Elhadji Ousmane Faye Ba": 16,
-   "Leo Estraviz López": 12,
-   "Antón Fernández López": 15
+   "Leo Rivas Rey": 14,
+   "Antón Fernández López": 12,
+   "Leo Estraviz López": 15
   },
-  "descargado": "2026-12-17T14:25"
+  "descargado": "2026-12-18T21:57"
  }
 ];
