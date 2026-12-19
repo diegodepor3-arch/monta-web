@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-19T01:17";
+const ACTUALIZADO = "2026-12-19T17:09";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -2215,17 +2215,6 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "CORUXO F.C.",
-    "pts": 22,
-    "pj": 15,
-    "g": 5,
-    "e": 7,
-    "p": 3,
-    "gf": 28,
-    "gc": 26,
-    "propio": false
-   },
-   {
     "equipo": "ATL. CORUÑA MONTAÑEROS C.F.",
     "pts": 22,
     "pj": 15,
@@ -2237,6 +2226,28 @@ const EQUIPOS = [
     "propio": true
    },
    {
+    "equipo": "U.D. OURENSE",
+    "pts": 22,
+    "pj": 16,
+    "g": 5,
+    "e": 7,
+    "p": 4,
+    "gf": 25,
+    "gc": 20,
+    "propio": false
+   },
+   {
+    "equipo": "CORUXO F.C.",
+    "pts": 22,
+    "pj": 15,
+    "g": 5,
+    "e": 7,
+    "p": 3,
+    "gf": 28,
+    "gc": 26,
+    "propio": false
+   },
+   {
     "equipo": "C.D. CHOCO",
     "pts": 21,
     "pj": 15,
@@ -2245,17 +2256,6 @@ const EQUIPOS = [
     "p": 6,
     "gf": 20,
     "gc": 20,
-    "propio": false
-   },
-   {
-    "equipo": "U.D. OURENSE",
-    "pts": 19,
-    "pj": 15,
-    "g": 4,
-    "e": 7,
-    "p": 4,
-    "gf": 21,
-    "gc": 19,
     "propio": false
    },
    {
@@ -2271,35 +2271,35 @@ const EQUIPOS = [
    },
    {
     "equipo": "ESCOLA DE FÚTBOL DSF",
+    "pts": 13,
+    "pj": 16,
+    "g": 2,
+    "e": 7,
+    "p": 7,
+    "gf": 16,
+    "gc": 24,
+    "propio": false
+   },
+   {
+    "equipo": "E.D. VAL MIÑOR NIGRÁN \"B\"",
     "pts": 12,
-    "pj": 15,
+    "pj": 16,
     "g": 2,
     "e": 6,
-    "p": 7,
-    "gf": 15,
-    "gc": 23,
+    "p": 8,
+    "gf": 23,
+    "gc": 33,
     "propio": false
    },
    {
     "equipo": "C.D. BOIRO",
     "pts": 12,
-    "pj": 15,
+    "pj": 16,
     "g": 3,
     "e": 3,
-    "p": 9,
-    "gf": 14,
-    "gc": 36,
-    "propio": false
-   },
-   {
-    "equipo": "E.D. VAL MIÑOR NIGRÁN \"B\"",
-    "pts": 11,
-    "pj": 15,
-    "g": 2,
-    "e": 5,
-    "p": 8,
-    "gf": 22,
-    "gc": 32,
+    "p": 10,
+    "gf": 15,
+    "gc": 40,
     "propio": false
    },
    {
@@ -3986,7 +3986,7 @@ const EQUIPOS = [
    "Borja Nicolás Pena Alvarado": 25,
    "Daniel Graña Rodríguez": 26
   },
-  "descargado": "2026-12-18T17:42"
+  "descargado": "2026-12-19T17:09"
  },
  {
   "id": "juvenil-b",
@@ -6803,7 +6803,7 @@ const EQUIPOS = [
    "Pedro Antón Costas": 18,
    "Daniel Dopico García": 21
   },
-  "descargado": "2026-12-18T17:42"
+  "descargado": "2026-12-19T17:09"
  },
  {
   "id": "cadete-a",
@@ -17548,7 +17548,7 @@ const EQUIPOS = [
    "Gael Zapata Grandal": 16,
    "Fabio Gundín Candia": 17
   },
-  "descargado": "2026-12-18T11:25"
+  "descargado": "2026-12-19T17:08"
  },
  {
   "id": "alevin-c",
@@ -18184,7 +18184,7 @@ const EQUIPOS = [
    "Enzo Martínez Díaz": 12,
    "Daniel Castellanos Gil": 13
   },
-  "descargado": "2026-12-18T11:25"
+  "descargado": "2026-12-19T17:08"
  },
  {
   "id": "benjamin-a",
@@ -19199,7 +19199,7 @@ const EQUIPOS = [
    "Manuel Aydillo González": 16,
    "Óscar Aydillo González": 17
   },
-  "descargado": "2026-12-18T11:25"
+  "descargado": "2026-12-19T17:09"
  },
  {
   "id": "benjamin-c",
@@ -19815,7 +19815,7 @@ const EQUIPOS = [
    "Alan Díaz López": 4,
    "Noah Rawson-Higgins González": 16
   },
-  "descargado": "2026-12-18T11:25"
+  "descargado": "2026-12-19T17:09"
  },
  {
   "id": "benjamin-b",
