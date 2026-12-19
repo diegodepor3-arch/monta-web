@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-19T17:09";
+const ACTUALIZADO = "2026-12-19T20:17";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -4031,12 +4031,12 @@ const EQUIPOS = [
   "clasificacion": [
    {
     "equipo": "S.D. RESIDENCIA",
-    "pts": 24,
-    "pj": 12,
-    "g": 7,
+    "pts": 27,
+    "pj": 13,
+    "g": 8,
     "e": 3,
     "p": 2,
-    "gf": 26,
+    "gf": 33,
     "gc": 18,
     "propio": false
    },
@@ -4197,12 +4197,12 @@ const EQUIPOS = [
    {
     "equipo": "MARINO C.F.",
     "pts": 1,
-    "pj": 12,
+    "pj": 13,
     "g": 0,
     "e": 1,
-    "p": 11,
+    "p": 12,
     "gf": 8,
-    "gc": 57,
+    "gc": 64,
     "propio": false
    }
   ],
@@ -5489,7 +5489,7 @@ const EQUIPOS = [
    "Sebastián Andrés Balza Aguilera": 22,
    "Roi Lago Suárez": 23
   },
-  "descargado": "2026-12-18T21:57"
+  "descargado": "2026-12-19T20:16"
  },
  {
   "id": "juvenil-c",
@@ -8393,7 +8393,7 @@ const EQUIPOS = [
    "Alejandro Sánchez Gallego": 22,
    "Dmytro Romashkevych": 23
   },
-  "descargado": "2026-12-18T17:43"
+  "descargado": "2026-12-19T20:15"
  },
  {
   "id": "cadete-b",
@@ -14838,7 +14838,7 @@ const EQUIPOS = [
    "Joel Ruiz-Moyano Plaza": 23,
    "Lucas García Aldao": 24
   },
-  "descargado": "2026-12-18T17:43"
+  "descargado": "2026-12-19T20:16"
  },
  {
   "id": "infantil-d",
@@ -15846,7 +15846,7 @@ const EQUIPOS = [
    "Xalo Bendaña Castro": 21,
    "Iván Pena Barriga": 22
   },
-  "descargado": "2026-12-18T21:57"
+  "descargado": "2026-12-19T20:17"
  },
  {
   "id": "alevin-a",
@@ -20426,7 +20426,7 @@ const EQUIPOS = [
    "Sergio Rama Pena": 15,
    "Mateo Teijido Ceniceros": 13
   },
-  "descargado": "2026-12-18T17:43"
+  "descargado": "2026-12-19T20:16"
  },
  {
   "id": "prebenjamin-a",
@@ -22912,6 +22912,6 @@ const EQUIPOS = [
    "Antón Fernández López": 12,
    "Leo Estraviz López": 15
   },
-  "descargado": "2026-12-18T21:57"
+  "descargado": "2026-12-19T20:17"
  }
 ];
