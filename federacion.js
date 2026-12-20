@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-20T08:07";
+const ACTUALIZADO = "2026-12-20T14:33";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -4041,6 +4041,28 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "VICTORIA C.F. \"B\"",
+    "pts": 25,
+    "pj": 13,
+    "g": 8,
+    "e": 1,
+    "p": 4,
+    "gf": 32,
+    "gc": 23,
+    "propio": false
+   },
+   {
+    "equipo": "ORILLAMAR S.D.",
+    "pts": 24,
+    "pj": 13,
+    "g": 6,
+    "e": 6,
+    "p": 1,
+    "gf": 28,
+    "gc": 11,
+    "propio": false
+   },
+   {
     "equipo": "SAN TIRSO S.D.",
     "pts": 24,
     "pj": 12,
@@ -4074,35 +4096,13 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "VICTORIA C.F. \"B\"",
-    "pts": 22,
-    "pj": 12,
-    "g": 7,
-    "e": 1,
-    "p": 4,
-    "gf": 29,
-    "gc": 23,
-    "propio": false
-   },
-   {
-    "equipo": "ORILLAMAR S.D.",
-    "pts": 21,
-    "pj": 12,
-    "g": 5,
-    "e": 6,
-    "p": 1,
-    "gf": 24,
-    "gc": 11,
-    "propio": false
-   },
-   {
     "equipo": "ATLETICO ARTEIXO",
-    "pts": 18,
-    "pj": 12,
-    "g": 5,
+    "pts": 21,
+    "pj": 13,
+    "g": 6,
     "e": 3,
     "p": 4,
-    "gf": 33,
+    "gf": 39,
     "gc": 21,
     "propio": false
    },
@@ -4131,12 +4131,12 @@ const EQUIPOS = [
    {
     "equipo": "C.F. DUMBRIA",
     "pts": 14,
-    "pj": 12,
+    "pj": 13,
     "g": 4,
     "e": 2,
-    "p": 6,
+    "p": 7,
     "gf": 25,
-    "gc": 25,
+    "gc": 31,
     "propio": false
    },
    {
@@ -4164,12 +4164,12 @@ const EQUIPOS = [
    {
     "equipo": "S.D.C.y R. NARON O FREIXO",
     "pts": 12,
-    "pj": 12,
+    "pj": 13,
     "g": 3,
     "e": 3,
-    "p": 6,
+    "p": 7,
     "gf": 26,
-    "gc": 28,
+    "gc": 32,
     "propio": false
    },
    {
@@ -4186,12 +4186,12 @@ const EQUIPOS = [
    {
     "equipo": "GALICIA DE CARANZA",
     "pts": 10,
-    "pj": 12,
+    "pj": 13,
     "g": 2,
     "e": 4,
-    "p": 6,
+    "p": 7,
     "gf": 21,
-    "gc": 22,
+    "gc": 25,
     "propio": false
    },
    {
@@ -5489,7 +5489,7 @@ const EQUIPOS = [
    "Sebastián Andrés Balza Aguilera": 22,
    "Roi Lago Suárez": 23
   },
-  "descargado": "2026-12-19T20:16"
+  "descargado": "2026-12-20T14:32"
  },
  {
   "id": "juvenil-c",
@@ -6937,13 +6937,13 @@ const EQUIPOS = [
    },
    {
     "equipo": "C.D. LUGO \"B\"",
-    "pts": 12,
-    "pj": 13,
-    "g": 3,
+    "pts": 15,
+    "pj": 14,
+    "g": 4,
     "e": 3,
     "p": 7,
-    "gf": 21,
-    "gc": 32,
+    "gf": 25,
+    "gc": 33,
     "propio": false
    },
    {
@@ -7004,12 +7004,12 @@ const EQUIPOS = [
    {
     "equipo": "VICTORIA F.C.",
     "pts": 7,
-    "pj": 13,
+    "pj": 14,
     "g": 2,
     "e": 1,
-    "p": 10,
-    "gf": 14,
-    "gc": 41,
+    "p": 11,
+    "gf": 15,
+    "gc": 45,
     "propio": false
    }
   ],
@@ -8393,7 +8393,7 @@ const EQUIPOS = [
    "Alejandro Sánchez Gallego": 22,
    "Dmytro Romashkevych": 23
   },
-  "descargado": "2026-12-19T20:15"
+  "descargado": "2026-12-20T14:32"
  },
  {
   "id": "cadete-b",
@@ -13756,6 +13756,17 @@ const EQUIPOS = [
   ],
   "clasificacion": [
    {
+    "equipo": "C.D. CALASANZ \"C\"",
+    "pts": 31,
+    "pj": 12,
+    "g": 10,
+    "e": 1,
+    "p": 1,
+    "gf": 71,
+    "gc": 18,
+    "propio": false
+   },
+   {
     "equipo": "RELÁMPAGO S. D.",
     "pts": 30,
     "pj": 11,
@@ -13764,17 +13775,6 @@ const EQUIPOS = [
     "p": 1,
     "gf": 67,
     "gc": 15,
-    "propio": false
-   },
-   {
-    "equipo": "C.D. CALASANZ \"C\"",
-    "pts": 28,
-    "pj": 11,
-    "g": 9,
-    "e": 1,
-    "p": 1,
-    "gf": 58,
-    "gc": 18,
     "propio": false
    },
    {
@@ -13789,14 +13789,25 @@ const EQUIPOS = [
     "propio": true
    },
    {
-    "equipo": "SILVA S.D. \"B\"",
-    "pts": 24,
-    "pj": 11,
+    "equipo": "VICTORIA C.F. \"C\"",
+    "pts": 25,
+    "pj": 12,
     "g": 8,
-    "e": 0,
+    "e": 1,
     "p": 3,
     "gf": 53,
-    "gc": 33,
+    "gc": 21,
+    "propio": false
+   },
+   {
+    "equipo": "SILVA S.D. \"B\"",
+    "pts": 24,
+    "pj": 12,
+    "g": 8,
+    "e": 0,
+    "p": 4,
+    "gf": 55,
+    "gc": 36,
     "propio": false
    },
    {
@@ -13822,47 +13833,36 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "VICTORIA C.F. \"C\"",
-    "pts": 22,
-    "pj": 11,
-    "g": 7,
-    "e": 1,
-    "p": 3,
-    "gf": 50,
-    "gc": 19,
-    "propio": false
-   },
-   {
     "equipo": "OZA JUVENIL S.D. \"B\"",
     "pts": 21,
-    "pj": 11,
+    "pj": 12,
     "g": 7,
     "e": 0,
-    "p": 4,
-    "gf": 54,
-    "gc": 26,
+    "p": 5,
+    "gf": 57,
+    "gc": 31,
     "propio": false
    },
    {
     "equipo": "A. C. RUEIRO",
-    "pts": 12,
-    "pj": 11,
-    "g": 4,
+    "pts": 15,
+    "pj": 12,
+    "g": 5,
     "e": 0,
     "p": 7,
-    "gf": 41,
-    "gc": 72,
+    "gf": 46,
+    "gc": 75,
     "propio": false
    },
    {
     "equipo": "C.D. CIUDAD",
-    "pts": 12,
-    "pj": 11,
-    "g": 4,
+    "pts": 15,
+    "pj": 12,
+    "g": 5,
     "e": 0,
     "p": 7,
-    "gf": 20,
-    "gc": 32,
+    "gf": 23,
+    "gc": 33,
     "propio": false
    },
    {
@@ -13901,23 +13901,23 @@ const EQUIPOS = [
    {
     "equipo": "SPORTING BURGO",
     "pts": 7,
-    "pj": 11,
+    "pj": 12,
     "g": 2,
     "e": 1,
-    "p": 8,
-    "gf": 11,
-    "gc": 53,
+    "p": 9,
+    "gf": 12,
+    "gc": 56,
     "propio": false
    },
    {
     "equipo": "PORTAZGO S.D.",
     "pts": 3,
-    "pj": 11,
+    "pj": 12,
     "g": 1,
     "e": 0,
-    "p": 10,
+    "p": 11,
     "gf": 14,
-    "gc": 84,
+    "gc": 97,
     "propio": false
    },
    {
@@ -14838,7 +14838,7 @@ const EQUIPOS = [
    "Joel Ruiz-Moyano Plaza": 23,
    "Lucas García Aldao": 24
   },
-  "descargado": "2026-12-19T20:16"
+  "descargado": "2026-12-20T14:32"
  },
  {
   "id": "infantil-d",
@@ -18214,12 +18214,12 @@ const EQUIPOS = [
   "clasificacion": [
    {
     "equipo": "R.C. DEPORTIVO SAD",
-    "pts": 39,
-    "pj": 13,
-    "g": 13,
+    "pts": 42,
+    "pj": 14,
+    "g": 14,
     "e": 0,
     "p": 0,
-    "gf": 127,
+    "gf": 130,
     "gc": 7,
     "propio": false
    },
@@ -18270,12 +18270,12 @@ const EQUIPOS = [
    {
     "equipo": "SANTA CRUZ C.F.",
     "pts": 28,
-    "pj": 13,
+    "pj": 14,
     "g": 9,
     "e": 1,
-    "p": 3,
+    "p": 4,
     "gf": 74,
-    "gc": 41,
+    "gc": 44,
     "propio": false
    },
    {
@@ -18334,6 +18334,17 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "U.D. CARRAL",
+    "pts": 11,
+    "pj": 14,
+    "g": 3,
+    "e": 2,
+    "p": 9,
+    "gf": 37,
+    "gc": 63,
+    "propio": false
+   },
+   {
     "equipo": "S.C.D. PASTORIZA",
     "pts": 9,
     "pj": 13,
@@ -18342,17 +18353,6 @@ const EQUIPOS = [
     "p": 10,
     "gf": 24,
     "gc": 67,
-    "propio": false
-   },
-   {
-    "equipo": "U.D. CARRAL",
-    "pts": 8,
-    "pj": 13,
-    "g": 2,
-    "e": 2,
-    "p": 9,
-    "gf": 29,
-    "gc": 62,
     "propio": false
    },
    {
@@ -18380,12 +18380,12 @@ const EQUIPOS = [
    {
     "equipo": "SILVA S.D.",
     "pts": 1,
-    "pj": 13,
+    "pj": 14,
     "g": 0,
     "e": 1,
-    "p": 12,
-    "gf": 6,
-    "gc": 128,
+    "p": 13,
+    "gf": 7,
+    "gc": 136,
     "propio": false
    }
   ],
@@ -19199,7 +19199,7 @@ const EQUIPOS = [
    "Manuel Aydillo González": 16,
    "Óscar Aydillo González": 17
   },
-  "descargado": "2026-12-19T17:09"
+  "descargado": "2026-12-20T14:31"
  },
  {
   "id": "benjamin-c",
@@ -19815,7 +19815,7 @@ const EQUIPOS = [
    "Alan Díaz López": 4,
    "Noah Rawson-Higgins González": 16
   },
-  "descargado": "2026-12-19T17:09"
+  "descargado": "2026-12-20T14:31"
  },
  {
   "id": "benjamin-b",
@@ -20426,7 +20426,7 @@ const EQUIPOS = [
    "Sergio Rama Pena": 15,
    "Mateo Teijido Ceniceros": 13
   },
-  "descargado": "2026-12-19T20:16"
+  "descargado": "2026-12-20T14:33"
  },
  {
   "id": "prebenjamin-a",
