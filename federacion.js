@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-20T14:33";
+const ACTUALIZADO = "2026-12-20T19:21";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -8474,6 +8474,17 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "SPORTING CAMBRE",
+    "pts": 23,
+    "pj": 13,
+    "g": 7,
+    "e": 2,
+    "p": 4,
+    "gf": 44,
+    "gc": 30,
+    "propio": false
+   },
+   {
     "equipo": "SILVA S.D.",
     "pts": 23,
     "pj": 12,
@@ -8482,17 +8493,6 @@ const EQUIPOS = [
     "p": 3,
     "gf": 40,
     "gc": 30,
-    "propio": false
-   },
-   {
-    "equipo": "SPORTING CAMBRE",
-    "pts": 20,
-    "pj": 12,
-    "g": 6,
-    "e": 2,
-    "p": 4,
-    "gf": 38,
-    "gc": 29,
     "propio": false
    },
    {
@@ -8541,13 +8541,13 @@ const EQUIPOS = [
    },
    {
     "equipo": "SAN TIRSO S.D. \"C\"",
-    "pts": 14,
-    "pj": 12,
+    "pts": 15,
+    "pj": 13,
     "g": 4,
-    "e": 2,
+    "e": 3,
     "p": 6,
-    "gf": 26,
-    "gc": 41,
+    "gf": 28,
+    "gc": 43,
     "propio": false
    },
    {
@@ -8563,24 +8563,24 @@ const EQUIPOS = [
    },
    {
     "equipo": "SPORTING MEICENDE",
-    "pts": 11,
-    "pj": 12,
+    "pts": 12,
+    "pj": 13,
     "g": 3,
-    "e": 2,
+    "e": 3,
     "p": 7,
-    "gf": 21,
-    "gc": 39,
+    "gf": 23,
+    "gc": 41,
     "propio": false
    },
    {
     "equipo": "U.D. CARRAL",
     "pts": 10,
-    "pj": 12,
+    "pj": 13,
     "g": 3,
     "e": 1,
-    "p": 8,
-    "gf": 16,
-    "gc": 38,
+    "p": 9,
+    "gf": 17,
+    "gc": 44,
     "propio": false
    },
    {
@@ -9910,7 +9910,7 @@ const EQUIPOS = [
    "Mauro Becerra Pérez": 21,
    "Rubén García Viñán": 22
   },
-  "descargado": "2026-12-20T01:55"
+  "descargado": "2026-12-20T19:20"
  },
  {
   "id": "cadete-c",
@@ -9953,14 +9953,25 @@ const EQUIPOS = [
   "clasificacion": [
    {
     "equipo": "ATLETICO CASTROS",
-    "pts": 33,
-    "pj": 11,
-    "g": 11,
+    "pts": 36,
+    "pj": 12,
+    "g": 12,
     "e": 0,
     "p": 0,
-    "gf": 51,
+    "gf": 56,
     "gc": 13,
     "propio": false
+   },
+   {
+    "equipo": "ATL. CORUÑA MONTAÑEROS C.F. \"C\"",
+    "pts": 28,
+    "pj": 12,
+    "g": 9,
+    "e": 1,
+    "p": 2,
+    "gf": 70,
+    "gc": 12,
+    "propio": true
    },
    {
     "equipo": "LICEO DE MONELOS S.D.",
@@ -9976,24 +9987,35 @@ const EQUIPOS = [
    {
     "equipo": "C.F. DEPORTIVO ORZÁN",
     "pts": 26,
-    "pj": 11,
+    "pj": 12,
     "g": 8,
     "e": 2,
-    "p": 1,
-    "gf": 48,
-    "gc": 15,
+    "p": 2,
+    "gf": 50,
+    "gc": 19,
     "propio": false
    },
    {
-    "equipo": "ATL. CORUÑA MONTAÑEROS C.F. \"C\"",
-    "pts": 25,
-    "pj": 11,
-    "g": 8,
+    "equipo": "COMPAÑIA DE MARIA",
+    "pts": 22,
+    "pj": 12,
+    "g": 7,
     "e": 1,
-    "p": 2,
-    "gf": 58,
-    "gc": 12,
-    "propio": true
+    "p": 4,
+    "gf": 42,
+    "gc": 28,
+    "propio": false
+   },
+   {
+    "equipo": "SILVA S.D. \"B\"",
+    "pts": 21,
+    "pj": 12,
+    "g": 7,
+    "e": 0,
+    "p": 5,
+    "gf": 41,
+    "gc": 25,
+    "propio": false
    },
    {
     "equipo": "ATLETICO ARTEIXO \"B\"",
@@ -10007,25 +10029,14 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "COMPAÑIA DE MARIA",
-    "pts": 19,
-    "pj": 11,
-    "g": 6,
-    "e": 1,
-    "p": 4,
-    "gf": 38,
-    "gc": 26,
-    "propio": false
-   },
-   {
-    "equipo": "SILVA S.D. \"B\"",
+    "equipo": "U.D. PAIOSACO- HIERROS",
     "pts": 18,
-    "pj": 11,
+    "pj": 12,
     "g": 6,
     "e": 0,
-    "p": 5,
-    "gf": 38,
-    "gc": 24,
+    "p": 6,
+    "gf": 46,
+    "gc": 17,
     "propio": false
    },
    {
@@ -10042,34 +10053,23 @@ const EQUIPOS = [
    {
     "equipo": "OZA JUVENIL S.D. \"B\"",
     "pts": 16,
-    "pj": 11,
+    "pj": 12,
     "g": 5,
     "e": 1,
-    "p": 5,
-    "gf": 22,
-    "gc": 25,
+    "p": 6,
+    "gf": 23,
+    "gc": 28,
     "propio": false
    },
    {
     "equipo": "IMPERATOR O.A.R. \"B\"",
     "pts": 15,
-    "pj": 11,
+    "pj": 12,
     "g": 5,
     "e": 0,
-    "p": 6,
+    "p": 7,
     "gf": 27,
-    "gc": 34,
-    "propio": false
-   },
-   {
-    "equipo": "U.D. PAIOSACO- HIERROS",
-    "pts": 15,
-    "pj": 11,
-    "g": 5,
-    "e": 0,
-    "p": 6,
-    "gf": 33,
-    "gc": 17,
+    "gc": 39,
     "propio": false
    },
    {
@@ -10097,23 +10097,23 @@ const EQUIPOS = [
    {
     "equipo": "RELÁMPAGO S. D.",
     "pts": 3,
-    "pj": 11,
+    "pj": 12,
     "g": 1,
     "e": 0,
-    "p": 10,
+    "p": 11,
     "gf": 10,
-    "gc": 66,
+    "gc": 79,
     "propio": false
    },
    {
     "equipo": "ORILLAMAR S.D. \"B\"",
     "pts": 3,
-    "pj": 11,
+    "pj": 12,
     "g": 1,
     "e": 0,
-    "p": 10,
+    "p": 11,
     "gf": 9,
-    "gc": 69,
+    "gc": 81,
     "propio": false
    },
    {
@@ -10234,8 +10234,8 @@ const EQUIPOS = [
     "hora": "16:00",
     "local": false,
     "rival": "ORILLAMAR S.D. \"B\"",
-    "resultado": "",
-    "campo": "Torre Nº 3"
+    "resultado": "0-12",
+    "campo": ""
    },
    {
     "jornada": 13,
@@ -10244,7 +10244,7 @@ const EQUIPOS = [
     "local": true,
     "rival": "RELÁMPAGO S. D.",
     "resultado": "",
-    "campo": ""
+    "campo": "Grela 1"
    },
    {
     "jornada": 14,
@@ -10403,22 +10403,22 @@ const EQUIPOS = [
   "competicion": "Cadete - 2ª Futgal · A Coruña | Grupo 1",
   "urlClasificacion": "https://www.futgal.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=26991173&codcompeticion=26991169",
   "escudos": {
+   "S.C.D. PASTORIZA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001134_O_NOSO_ESCUDO_2.jpg",
+   "SILVA S.D. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001103292_escudo_rfgf.jpg",
+   "OZA JUVENIL S.D. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000734970_00100_0000629374_Untitled_-_1.jpg",
    "ATLETICO ARTEIXO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001414249_Escudo_Arteixo.png",
    "LICEO DE MONELOS S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000884334_liceo_monelos_1.png",
-   "S.C.D. PASTORIZA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001134_O_NOSO_ESCUDO_2.jpg",
-   "TORRE S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000957278_descarga__3_.jpg",
-   "CLUB ROSALÍA MERA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001008004_ROSALIA_MERA_ESCUDO_GRANDE.jpg",
-   "CLUB POLIDEPORTIVO ESCLAVAS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001133115_4DA7C320_0949_4D89_A088_624E6471CBA6.jpeg",
-   "RELÁMPAGO S. D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000894509_Escudo.PNG",
-   "U.D. PAIOSACO- HIERROS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0012024828_escudo_66px.png",
    "C.F. DEPORTIVO ORZÁN": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001623837_RANSPARENTE.png",
    "COMPAÑIA DE MARIA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0012079561_Logo_Nuevo.png",
+   "CLUB ROSALÍA MERA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001008004_ROSALIA_MERA_ESCUDO_GRANDE.jpg",
+   "CLUB POLIDEPORTIVO ESCLAVAS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001133115_4DA7C320_0949_4D89_A088_624E6471CBA6.jpeg",
    "IMPERATOR O.A.R. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000911974_ESCUDO__IMPERATOR_final.png",
    "ATLETICO CASTROS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001611037_escudo128.png",
    "ORILLAMAR S.D. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000941018_ESCUDO_OFICIAL_ORILLAMAR_SD_PRINCIPAL.jpg",
    "ATL. CORUÑA MONTAÑEROS C.F. \"C\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000889647_AtleticoCorunaMonta.png",
-   "SILVA S.D. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001103292_escudo_rfgf.jpg",
-   "OZA JUVENIL S.D. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000734970_00100_0000629374_Untitled_-_1.jpg"
+   "RELÁMPAGO S. D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000894509_Escudo.PNG",
+   "TORRE S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000957278_descarga__3_.jpg",
+   "U.D. PAIOSACO- HIERROS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0012024828_escudo_66px.png"
   },
   "actas": {
    "2": {
@@ -11348,6 +11348,94 @@ const EQUIPOS = [
     ],
     "rm": {},
     "id": "1496286"
+   },
+   "12": {
+    "t": [
+     "Nicolás Blanco Fernández",
+     "Nicolás Alonso De Andrés",
+     "Miguel Paz Souto",
+     "Diego Santos Sánchez",
+     "Adrián Vilar Castro",
+     "Mateo Vidal Pérez",
+     "Gian Arthur Peñaloza Arias",
+     "Luis Alfonso Varela",
+     "Mauro Becerra Pérez",
+     "Alejandro Sánchez Gallego",
+     "Daniel Álvarez López"
+    ],
+    "s": [
+     "Brais Portela Solla",
+     "Hugo Lobelos Canosa",
+     "Martín Sánchez Caamaño",
+     "Pedro Fernández Paya",
+     "Samuel Vázquez Lago"
+    ],
+    "e": [
+     "Hugo Lobelos Canosa",
+     "Brais Portela Solla",
+     "Martín Sánchez Caamaño",
+     "Samuel Vázquez Lago",
+     "Pedro Fernández Paya"
+    ],
+    "g": {
+     "Alejandro Sánchez Gallego": 1,
+     "Mauro Becerra Pérez": 3,
+     "Daniel Álvarez López": 2,
+     "Miguel Paz Souto": 1,
+     "Pedro Fernández Paya": 2,
+     "Hugo Lobelos Canosa": 1,
+     "Samuel Vázquez Lago": 1,
+     "Martín Sánchez Caamaño": 1
+    },
+    "a": [],
+    "r": [],
+    "d": {
+     "Nicolás Blanco Fernández": 1,
+     "Nicolás Alonso De Andrés": 2,
+     "Miguel Paz Souto": 3,
+     "Diego Santos Sánchez": 4,
+     "Adrián Vilar Castro": 5,
+     "Mateo Vidal Pérez": 6,
+     "Gian Arthur Peñaloza Arias": 7,
+     "Luis Alfonso Varela": 8,
+     "Mauro Becerra Pérez": 9,
+     "Alejandro Sánchez Gallego": 10,
+     "Daniel Álvarez López": 21,
+     "Brais Portela Solla": 12,
+     "Hugo Lobelos Canosa": 15,
+     "Martín Sánchez Caamaño": 16,
+     "Pedro Fernández Paya": 17,
+     "Samuel Vázquez Lago": 19
+    },
+    "c": [
+     [
+      "Hugo Lobelos Canosa",
+      "Adrián Vilar Castro",
+      40
+     ],
+     [
+      "Brais Portela Solla",
+      "Nicolás Alonso De Andrés",
+      40
+     ],
+     [
+      "Martín Sánchez Caamaño",
+      "Mateo Vidal Pérez",
+      40
+     ],
+     [
+      "Samuel Vázquez Lago",
+      "Alejandro Sánchez Gallego",
+      40
+     ],
+     [
+      "Pedro Fernández Paya",
+      "Daniel Álvarez López",
+      40
+     ]
+    ],
+    "rm": {},
+    "id": "1496295"
    }
   },
   "dorsales": {
@@ -11358,25 +11446,25 @@ const EQUIPOS = [
    "Samuel Vázquez Lago": 7,
    "Alejandro Sánchez Gallego": 10,
    "Mateo Vidal Pérez": 6,
+   "Nicolás Blanco Fernández": 1,
    "Martín Sánchez Caamaño": 8,
    "Pedro Fernández Paya": 11,
-   "Nicolás Blanco Fernández": 1,
-   "Diego Santos Sánchez": 5,
+   "Adrián Vilar Castro": 5,
    "Gian Arthur Peñaloza Arias": 15,
-   "Adrián Vilar Castro": 12,
+   "Marcelo Piñón Uzcátegui": 12,
    "Hugo Lobelos Canosa": 14,
    "Martín Baeza Méndez": 16,
    "Xoel Yáñez Souto": 17,
-   "Marcelo Piñón Uzcátegui": 18,
+   "Diego Santos Sánchez": 18,
    "Hugo Costa Ferreiro": 13,
    "Luis Alfonso Varela": 20,
-   "Daniel Álvarez López": 19,
-   "Xoel Blanco Manteiga": 21,
+   "Daniel Álvarez López": 21,
+   "Xoel Blanco Manteiga": 19,
    "Brais Portela Solla": 22,
    "Valentín Seijo Abeledo": 23,
    "David Insua Cambeiro": 24
   },
-  "descargado": "2026-12-20T01:55"
+  "descargado": "2026-12-20T19:20"
  },
  {
   "id": "infantil-a",
@@ -14879,6 +14967,17 @@ const EQUIPOS = [
   "delegados": [],
   "clasificacion": [
    {
+    "equipo": "U.D.J. ALMEIRAS \"B\"",
+    "pts": 30,
+    "pj": 11,
+    "g": 10,
+    "e": 0,
+    "p": 1,
+    "gf": 81,
+    "gc": 15,
+    "propio": false
+   },
+   {
     "equipo": "ATLÉTICO CORUÑA MONTAÑEROS C.F. \"D\"",
     "pts": 30,
     "pj": 10,
@@ -14890,24 +14989,13 @@ const EQUIPOS = [
     "propio": true
    },
    {
-    "equipo": "U.D.J. ALMEIRAS \"B\"",
-    "pts": 27,
-    "pj": 10,
-    "g": 9,
-    "e": 0,
-    "p": 1,
-    "gf": 70,
-    "gc": 15,
-    "propio": false
-   },
-   {
     "equipo": "COLEGIO LICEO",
-    "pts": 22,
-    "pj": 10,
-    "g": 7,
+    "pts": 25,
+    "pj": 11,
+    "g": 8,
     "e": 1,
     "p": 2,
-    "gf": 57,
+    "gf": 66,
     "gc": 17,
     "propio": false
    },
@@ -14925,12 +15013,12 @@ const EQUIPOS = [
    {
     "equipo": "C. D. CALASANZ \"D\"",
     "pts": 22,
-    "pj": 10,
+    "pj": 11,
     "g": 7,
     "e": 1,
-    "p": 2,
+    "p": 3,
     "gf": 54,
-    "gc": 19,
+    "gc": 28,
     "propio": false
    },
    {
@@ -15002,12 +15090,12 @@ const EQUIPOS = [
    {
     "equipo": "SP CORUÑES SDC \"C\"",
     "pts": 4,
-    "pj": 10,
+    "pj": 11,
     "g": 1,
     "e": 1,
-    "p": 8,
+    "p": 9,
     "gf": 26,
-    "gc": 73,
+    "gc": 84,
     "propio": false
    },
    {
@@ -15846,7 +15934,7 @@ const EQUIPOS = [
    "Xalo Bendaña Castro": 21,
    "Iván Pena Barriga": 22
   },
-  "descargado": "2026-12-19T20:17"
+  "descargado": "2026-12-20T19:19"
  },
  {
   "id": "alevin-a",
@@ -20479,12 +20567,12 @@ const EQUIPOS = [
    },
    {
     "equipo": "ATL. CORUÑA MONTAÑEROS C.F",
-    "pts": 20,
-    "pj": 9,
-    "g": 6,
+    "pts": 23,
+    "pj": 10,
+    "g": 7,
     "e": 2,
     "p": 1,
-    "gf": 20,
+    "gf": 24,
     "gc": 8,
     "propio": true
    },
@@ -20579,12 +20667,12 @@ const EQUIPOS = [
    {
     "equipo": "SPORTING CORUÑES",
     "pts": 4,
-    "pj": 9,
+    "pj": 10,
     "g": 1,
     "e": 1,
-    "p": 7,
+    "p": 8,
     "gf": 7,
-    "gc": 19,
+    "gc": 23,
     "propio": false
    },
    {
@@ -20698,8 +20786,8 @@ const EQUIPOS = [
     "hora": "11:00",
     "local": false,
     "rival": "SPORTING CORUÑES",
-    "resultado": "",
-    "campo": "Torre Nº 5"
+    "resultado": "0-4",
+    "campo": ""
    },
    {
     "jornada": 11,
@@ -20708,7 +20796,7 @@ const EQUIPOS = [
     "local": true,
     "rival": "SPORTING CAMBRE",
     "resultado": "",
-    "campo": ""
+    "campo": "MUNICIPAL EIRIS - LAMADOSA 1"
    },
    {
     "jornada": 12,
@@ -20849,20 +20937,20 @@ const EQUIPOS = [
   "competicion": "Prebenjamin - Primera Futgal · A Coruña | G1",
   "urlClasificacion": "https://www.futgal.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=26991242&codcompeticion=26991233",
   "escudos": {
-   "SADA C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000931604_Sada_CF_escudo_FUTGAL.png",
-   "ATLETICO ARTEIXO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001414249_Escudo_Arteixo.png",
-   "E.D. LUIS CALVO SANZ": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001004731_LOGO_ALTA_RES_ESCOLAS_CALVO.jpg",
-   "OLIMPICO C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000867912_escudo_federaci_n.jpg",
-   "SPORTING CAMBRE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000801589_ESCUDO_ESPORTING_CAMBRE.jpg",
-   "VICTORIA C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000004135_victoriacfblanco.jpg",
+   "URAL ESPAÑOL C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000891301_ESCUDO_URAL_B.jpg",
    "UD CARRAL": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001484347_Carral.jpg",
    "SANTA MARIA DEL MAR": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001611104_Escudo_sin_fondo.png",
-   "URAL ESPAÑOL C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000891301_ESCUDO_URAL_B.jpg",
-   "SANTA CRUZ C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000901695_EscudoSantaExpandido_002.jpg",
+   "C.D. CALASANZ": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001120003_escudo_calasanz.jpg",
+   "OZA JUVENIL S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000734970_00100_0000629374_Untitled_-_1.jpg",
+   "E.D. LUIS CALVO SANZ": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001004731_LOGO_ALTA_RES_ESCOLAS_CALVO.jpg",
+   "OLIMPICO C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000867912_escudo_federaci_n.jpg",
+   "SADA C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000931604_Sada_CF_escudo_FUTGAL.png",
+   "ATLETICO ARTEIXO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001414249_Escudo_Arteixo.png",
    "SPORTING CORUÑES": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000801946_escudo-4154.jpg",
    "ATL. CORUÑA MONTAÑEROS C.F": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000889647_AtleticoCorunaMonta.png",
-   "C.D. CALASANZ": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001120003_escudo_calasanz.jpg",
-   "OZA JUVENIL S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000734970_00100_0000629374_Untitled_-_1.jpg"
+   "SPORTING CAMBRE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000801589_ESCUDO_ESPORTING_CAMBRE.jpg",
+   "SANTA CRUZ C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000901695_EscudoSantaExpandido_002.jpg",
+   "VICTORIA C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000004135_victoriacfblanco.jpg"
   },
   "actas": {
    "1": {
@@ -21221,6 +21309,47 @@ const EQUIPOS = [
     "c": [],
     "rm": {},
     "id": "1501538"
+   },
+   "10": {
+    "t": [
+     "Ian Sánchez Arias",
+     "Iago Naveira García",
+     "Enzo Paparella Rodríguez",
+     "Ángel Esmoris Galindo",
+     "Jorge Sepúlveda Domínguez",
+     "Lucas Gómez Carcedo",
+     "Álvaro Fernández Dans"
+    ],
+    "s": [
+     "Cibrán Fernández González",
+     "Matheus Lopes Dias",
+     "Noah Rocha Sánchez",
+     "Anxo Antelo Barros",
+     "Enzo Martínez Ávila",
+     "Raphael De Araujo Lima"
+    ],
+    "e": [],
+    "g": {},
+    "a": [],
+    "r": [],
+    "d": {
+     "Ian Sánchez Arias": 1,
+     "Iago Naveira García": 3,
+     "Enzo Paparella Rodríguez": 6,
+     "Ángel Esmoris Galindo": 7,
+     "Jorge Sepúlveda Domínguez": 8,
+     "Lucas Gómez Carcedo": 10,
+     "Álvaro Fernández Dans": 12,
+     "Cibrán Fernández González": 2,
+     "Matheus Lopes Dias": 4,
+     "Noah Rocha Sánchez": 5,
+     "Anxo Antelo Barros": 9,
+     "Enzo Martínez Ávila": 11,
+     "Raphael De Araujo Lima": 14
+    },
+    "c": [],
+    "rm": {},
+    "id": "1501546"
    }
   },
   "dorsales": {
@@ -21238,7 +21367,7 @@ const EQUIPOS = [
    "Enzo Martínez Ávila": 11,
    "Raphael De Araujo Lima": 14
   },
-  "descargado": "2026-12-20T01:55"
+  "descargado": "2026-12-20T19:21"
  },
  {
   "id": "prebenjamin-b",
@@ -22912,6 +23041,6 @@ const EQUIPOS = [
    "Antón Fernández López": 12,
    "Leo Estraviz López": 15
   },
-  "descargado": "2026-12-19T20:17"
+  "descargado": "2026-12-20T19:19"
  }
 ];
