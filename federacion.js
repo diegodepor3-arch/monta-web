@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-19T20:17";
+const ACTUALIZADO = "2026-12-20T01:56";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -9910,7 +9910,7 @@ const EQUIPOS = [
    "Mauro Becerra Pérez": 21,
    "Rubén García Viñán": 22
   },
-  "descargado": "2026-12-18T21:58"
+  "descargado": "2026-12-20T01:55"
  },
  {
   "id": "cadete-c",
@@ -11376,7 +11376,7 @@ const EQUIPOS = [
    "Valentín Seijo Abeledo": 23,
    "David Insua Cambeiro": 24
   },
-  "descargado": "2026-12-19T01:16"
+  "descargado": "2026-12-20T01:55"
  },
  {
   "id": "infantil-a",
@@ -12710,22 +12710,22 @@ const EQUIPOS = [
    {
     "equipo": "IMPERATOR O.A.R.",
     "pts": 13,
-    "pj": 12,
+    "pj": 13,
     "g": 4,
     "e": 1,
-    "p": 7,
+    "p": 8,
     "gf": 26,
-    "gc": 29,
+    "gc": 30,
     "propio": false
    },
    {
     "equipo": "SDC ORDENES",
-    "pts": 9,
-    "pj": 12,
-    "g": 3,
+    "pts": 12,
+    "pj": 13,
+    "g": 4,
     "e": 0,
     "p": 9,
-    "gf": 24,
+    "gf": 25,
     "gc": 40,
     "propio": false
    },
@@ -13716,7 +13716,7 @@ const EQUIPOS = [
    "Pablo Piñón Arévalo": 21,
    "Alejandro Ramil Vázquez": 22
   },
-  "descargado": "2026-12-19T01:16"
+  "descargado": "2026-12-20T01:56"
  },
  {
   "id": "infantil-c",
@@ -16915,7 +16915,7 @@ const EQUIPOS = [
    "Sebastián López Ganem": 17,
    "Izan Pose Seijas": 14
   },
-  "descargado": "2026-12-19T01:16"
+  "descargado": "2026-12-20T01:56"
  },
  {
   "id": "alevin-b",
@@ -21238,7 +21238,7 @@ const EQUIPOS = [
    "Enzo Martínez Ávila": 11,
    "Raphael De Araujo Lima": 14
   },
-  "descargado": "2026-12-18T21:58"
+  "descargado": "2026-12-20T01:55"
  },
  {
   "id": "prebenjamin-b",
@@ -21840,7 +21840,7 @@ const EQUIPOS = [
    "Raphael De Araujo Lima": 13,
    "Miguel Ángel Ossa Briceño": 14
   },
-  "descargado": "2026-12-19T01:15"
+  "descargado": "2026-12-20T01:55"
  },
  {
   "id": "alevin-acea",
