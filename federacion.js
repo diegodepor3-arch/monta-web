@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-20T01:56";
+const ACTUALIZADO = "2026-12-20T08:07";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -58,12 +58,12 @@ const EQUIPOS = [
    {
     "equipo": "PONTEVEDRA C.F. \"B\"",
     "pts": 26,
-    "pj": 15,
+    "pj": 16,
     "g": 8,
     "e": 2,
-    "p": 5,
+    "p": 6,
     "gf": 27,
-    "gc": 17,
+    "gc": 18,
     "propio": false
    },
    {
@@ -75,6 +75,17 @@ const EQUIPOS = [
     "p": 3,
     "gf": 29,
     "gc": 22,
+    "propio": false
+   },
+   {
+    "equipo": "C.D. ESTRADENSE",
+    "pts": 24,
+    "pj": 16,
+    "g": 7,
+    "e": 3,
+    "p": 6,
+    "gf": 26,
+    "gc": 24,
     "propio": false
    },
    {
@@ -111,14 +122,14 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "C.D. ESTRADENSE",
+    "equipo": "U.D. SOMOZAS",
     "pts": 21,
-    "pj": 15,
-    "g": 6,
-    "e": 3,
-    "p": 6,
-    "gf": 25,
-    "gc": 24,
+    "pj": 16,
+    "g": 5,
+    "e": 6,
+    "p": 5,
+    "gf": 23,
+    "gc": 19,
     "propio": false
    },
    {
@@ -133,14 +144,47 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "ATLETICO ARTEIXO",
+    "pts": 20,
+    "pj": 16,
+    "g": 4,
+    "e": 8,
+    "p": 4,
+    "gf": 23,
+    "gc": 25,
+    "propio": false
+   },
+   {
+    "equipo": "CELTIGA F.C.",
+    "pts": 20,
+    "pj": 16,
+    "g": 4,
+    "e": 8,
+    "p": 4,
+    "gf": 18,
+    "gc": 20,
+    "propio": false
+   },
+   {
+    "equipo": "ANTELA F.C.",
+    "pts": 20,
+    "pj": 16,
+    "g": 5,
+    "e": 5,
+    "p": 6,
+    "gf": 15,
+    "gc": 20,
+    "propio": false
+   },
+   {
     "equipo": "C.D. ARENTEIRO",
     "pts": 20,
-    "pj": 15,
+    "pj": 16,
     "g": 6,
     "e": 2,
-    "p": 7,
-    "gf": 19,
-    "gc": 20,
+    "p": 8,
+    "gf": 20,
+    "gc": 25,
     "propio": false
    },
    {
@@ -155,47 +199,14 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "ATLETICO ARTEIXO",
-    "pts": 19,
-    "pj": 15,
-    "g": 4,
-    "e": 7,
-    "p": 4,
-    "gf": 23,
-    "gc": 25,
-    "propio": false
-   },
-   {
-    "equipo": "CELTIGA F.C.",
-    "pts": 19,
-    "pj": 15,
-    "g": 4,
-    "e": 7,
-    "p": 4,
-    "gf": 18,
-    "gc": 20,
-    "propio": false
-   },
-   {
-    "equipo": "U.D. SOMOZAS",
-    "pts": 18,
-    "pj": 15,
-    "g": 4,
-    "e": 6,
-    "p": 5,
-    "gf": 18,
-    "gc": 18,
-    "propio": false
-   },
-   {
     "equipo": "RACING CLUB VILLALBES",
     "pts": 18,
-    "pj": 15,
+    "pj": 16,
     "g": 4,
     "e": 6,
-    "p": 5,
+    "p": 6,
     "gf": 18,
-    "gc": 18,
+    "gc": 19,
     "propio": false
    },
    {
@@ -206,17 +217,6 @@ const EQUIPOS = [
     "e": 3,
     "p": 7,
     "gf": 17,
-    "gc": 20,
-    "propio": false
-   },
-   {
-    "equipo": "ANTELA F.C.",
-    "pts": 17,
-    "pj": 15,
-    "g": 4,
-    "e": 5,
-    "p": 6,
-    "gf": 14,
     "gc": 20,
     "propio": false
    },
@@ -2095,7 +2095,7 @@ const EQUIPOS = [
     }
    }
   },
-  "descargado": "2026-12-19T01:17"
+  "descargado": "2026-12-20T08:06"
  },
  {
   "id": "juvenil-a",
@@ -2271,24 +2271,13 @@ const EQUIPOS = [
    },
    {
     "equipo": "ESCOLA DE FÚTBOL DSF",
-    "pts": 13,
+    "pts": 15,
     "pj": 16,
-    "g": 2,
-    "e": 7,
-    "p": 7,
-    "gf": 16,
-    "gc": 24,
-    "propio": false
-   },
-   {
-    "equipo": "E.D. VAL MIÑOR NIGRÁN \"B\"",
-    "pts": 12,
-    "pj": 16,
-    "g": 2,
+    "g": 3,
     "e": 6,
-    "p": 8,
-    "gf": 23,
-    "gc": 33,
+    "p": 7,
+    "gf": 17,
+    "gc": 24,
     "propio": false
    },
    {
@@ -2300,6 +2289,17 @@ const EQUIPOS = [
     "p": 10,
     "gf": 15,
     "gc": 40,
+    "propio": false
+   },
+   {
+    "equipo": "E.D. VAL MIÑOR NIGRÁN \"B\"",
+    "pts": 11,
+    "pj": 16,
+    "g": 2,
+    "e": 5,
+    "p": 9,
+    "gf": 23,
+    "gc": 34,
     "propio": false
    },
    {
@@ -3986,7 +3986,7 @@ const EQUIPOS = [
    "Borja Nicolás Pena Alvarado": 25,
    "Daniel Graña Rodríguez": 26
   },
-  "descargado": "2026-12-19T17:09"
+  "descargado": "2026-12-20T08:07"
  },
  {
   "id": "juvenil-b",
@@ -6803,7 +6803,7 @@ const EQUIPOS = [
    "Pedro Antón Costas": 18,
    "Daniel Dopico García": 21
   },
-  "descargado": "2026-12-19T17:09"
+  "descargado": "2026-12-20T08:07"
  },
  {
   "id": "cadete-a",
@@ -11422,23 +11422,23 @@ const EQUIPOS = [
    },
    {
     "equipo": "R.C. DEPORTIVO",
-    "pts": 36,
-    "pj": 13,
-    "g": 12,
+    "pts": 39,
+    "pj": 14,
+    "g": 13,
     "e": 0,
     "p": 1,
-    "gf": 91,
+    "gf": 96,
     "gc": 7,
     "propio": false
    },
    {
     "equipo": "E.D. VAL MIÑOR NIGRÁN",
-    "pts": 27,
-    "pj": 13,
-    "g": 9,
+    "pts": 30,
+    "pj": 14,
+    "g": 10,
     "e": 0,
     "p": 4,
-    "gf": 42,
+    "gf": 45,
     "gc": 16,
     "propio": false
    },
@@ -11454,14 +11454,25 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "URAL ESPAÑOL C.F.",
+    "pts": 23,
+    "pj": 14,
+    "g": 7,
+    "e": 2,
+    "p": 5,
+    "gf": 30,
+    "gc": 28,
+    "propio": false
+   },
+   {
     "equipo": "E.D. XUVENTUDE OROSO",
     "pts": 22,
-    "pj": 13,
+    "pj": 14,
     "g": 6,
     "e": 4,
-    "p": 3,
+    "p": 4,
     "gf": 17,
-    "gc": 14,
+    "gc": 17,
     "propio": false
    },
    {
@@ -11487,17 +11498,6 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "URAL ESPAÑOL C.F.",
-    "pts": 20,
-    "pj": 13,
-    "g": 6,
-    "e": 2,
-    "p": 5,
-    "gf": 25,
-    "gc": 28,
-    "propio": false
-   },
-   {
     "equipo": "PONTEVEDRA C.F.",
     "pts": 17,
     "pj": 13,
@@ -11511,23 +11511,23 @@ const EQUIPOS = [
    {
     "equipo": "A.J. LÉREZ",
     "pts": 14,
-    "pj": 13,
+    "pj": 14,
     "g": 4,
     "e": 2,
-    "p": 7,
+    "p": 8,
     "gf": 21,
-    "gc": 37,
+    "gc": 42,
     "propio": false
    },
    {
     "equipo": "PABELLON OURENSE C.F.",
     "pts": 13,
-    "pj": 13,
+    "pj": 14,
     "g": 3,
     "e": 4,
-    "p": 6,
+    "p": 7,
     "gf": 24,
-    "gc": 32,
+    "gc": 37,
     "propio": false
    },
    {
@@ -12547,7 +12547,7 @@ const EQUIPOS = [
    "Jacobo Rodríguez Canedo": 22,
    "Adrián Ríos Naya": 23
   },
-  "descargado": "2026-12-19T01:17"
+  "descargado": "2026-12-20T08:06"
  },
  {
   "id": "infantil-b",
@@ -17548,7 +17548,7 @@ const EQUIPOS = [
    "Gael Zapata Grandal": 16,
    "Fabio Gundín Candia": 17
   },
-  "descargado": "2026-12-19T17:08"
+  "descargado": "2026-12-20T08:06"
  },
  {
   "id": "alevin-c",
@@ -18184,7 +18184,7 @@ const EQUIPOS = [
    "Enzo Martínez Díaz": 12,
    "Daniel Castellanos Gil": 13
   },
-  "descargado": "2026-12-19T17:08"
+  "descargado": "2026-12-20T08:07"
  },
  {
   "id": "benjamin-a",
