@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-24T00:20";
+const ACTUALIZADO = "2026-12-24T07:26";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -2095,7 +2095,7 @@ const EQUIPOS = [
     }
    }
   },
-  "descargado": "2026-12-23T05:59"
+  "descargado": "2026-12-24T07:25"
  },
  {
   "id": "juvenil-a",
@@ -4075,7 +4075,7 @@ const EQUIPOS = [
    "Borja Nicolás Pena Alvarado": 25,
    "Daniel Graña Rodríguez": 26
   },
-  "descargado": "2026-12-23T13:45"
+  "descargado": "2026-12-24T07:26"
  },
  {
   "id": "juvenil-b",
@@ -14038,7 +14038,7 @@ const EQUIPOS = [
    "Pablo Piñón Arévalo": 21,
    "Alejandro Ramil Vázquez": 22
   },
-  "descargado": "2026-12-23T13:44"
+  "descargado": "2026-12-24T07:25"
  },
  {
   "id": "infantil-c",
@@ -21654,7 +21654,7 @@ const EQUIPOS = [
    "Enzo Martínez Ávila": 11,
    "Raphael De Araujo Lima": 14
   },
-  "descargado": "2026-12-23T13:44"
+  "descargado": "2026-12-24T07:26"
  },
  {
   "id": "prebenjamin-b",
@@ -22256,7 +22256,7 @@ const EQUIPOS = [
    "Raphael De Araujo Lima": 13,
    "Miguel Ángel Ossa Briceño": 14
   },
-  "descargado": "2026-12-23T13:44"
+  "descargado": "2026-12-24T07:26"
  },
  {
   "id": "alevin-acea",
@@ -23328,6 +23328,6 @@ const EQUIPOS = [
    "Antón Fernández López": 12,
    "Leo Estraviz López": 15
   },
-  "descargado": "2026-12-23T05:58"
+  "descargado": "2026-12-24T07:25"
  }
 ];
