@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-23T19:59";
+const ACTUALIZADO = "2026-12-24T00:20";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -10091,7 +10091,7 @@ const EQUIPOS = [
    "Mauro Becerra Pérez": 21,
    "Rubén García Viñán": 22
   },
-  "descargado": "2026-12-23T05:58"
+  "descargado": "2026-12-24T00:20"
  },
  {
   "id": "cadete-c",
@@ -11645,7 +11645,7 @@ const EQUIPOS = [
    "Valentín Seijo Abeledo": 23,
    "David Insua Cambeiro": 24
   },
-  "descargado": "2026-12-23T05:58"
+  "descargado": "2026-12-24T00:20"
  },
  {
   "id": "infantil-a",
@@ -14111,17 +14111,6 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "C.F. BATALLADOR S.D.",
-    "pts": 25,
-    "pj": 12,
-    "g": 8,
-    "e": 1,
-    "p": 3,
-    "gf": 58,
-    "gc": 20,
-    "propio": false
-   },
-   {
     "equipo": "VICTORIA C.F. \"C\"",
     "pts": 25,
     "pj": 12,
@@ -14155,6 +14144,17 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "C.F. BATALLADOR S.D.",
+    "pts": 22,
+    "pj": 12,
+    "g": 7,
+    "e": 1,
+    "p": 4,
+    "gf": 54,
+    "gc": 23,
+    "propio": false
+   },
+   {
     "equipo": "OZA JUVENIL S.D. \"B\"",
     "pts": 21,
     "pj": 12,
@@ -14166,6 +14166,17 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "C.D. CIUDAD",
+    "pts": 18,
+    "pj": 12,
+    "g": 6,
+    "e": 0,
+    "p": 6,
+    "gf": 26,
+    "gc": 29,
+    "propio": false
+   },
+   {
     "equipo": "A. C. RUEIRO",
     "pts": 15,
     "pj": 12,
@@ -14174,17 +14185,6 @@ const EQUIPOS = [
     "p": 7,
     "gf": 46,
     "gc": 75,
-    "propio": false
-   },
-   {
-    "equipo": "C.D. CIUDAD",
-    "pts": 15,
-    "pj": 12,
-    "g": 5,
-    "e": 0,
-    "p": 7,
-    "gf": 23,
-    "gc": 33,
     "propio": false
    },
    {
@@ -15213,7 +15213,7 @@ const EQUIPOS = [
    "Joel Ruiz-Moyano Plaza": 23,
    "Lucas García Aldao": 24
   },
-  "descargado": "2026-12-22T23:54"
+  "descargado": "2026-12-24T00:19"
  },
  {
   "id": "infantil-d",
@@ -16221,7 +16221,7 @@ const EQUIPOS = [
    "Xalo Bendaña Castro": 21,
    "Iván Pena Barriga": 22
   },
-  "descargado": "2026-12-23T05:57"
+  "descargado": "2026-12-24T00:19"
  },
  {
   "id": "alevin-a",
@@ -20190,7 +20190,7 @@ const EQUIPOS = [
    "Alan Díaz López": 4,
    "Noah Rawson-Higgins González": 16
   },
-  "descargado": "2026-12-22T23:53"
+  "descargado": "2026-12-24T00:19"
  },
  {
   "id": "benjamin-b",
@@ -20801,7 +20801,7 @@ const EQUIPOS = [
    "Sergio Rama Pena": 15,
    "Mateo Teijido Ceniceros": 13
   },
-  "descargado": "2026-12-23T05:58"
+  "descargado": "2026-12-24T00:20"
  },
  {
   "id": "prebenjamin-a",
