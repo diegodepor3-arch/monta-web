@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-25T17:44";
+const ACTUALIZADO = "2026-12-25T22:52";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -2095,7 +2095,7 @@ const EQUIPOS = [
     }
    }
   },
-  "descargado": "2026-12-25T02:32"
+  "descargado": "2026-12-25T22:51"
  },
  {
   "id": "juvenil-a",
@@ -4075,7 +4075,7 @@ const EQUIPOS = [
    "Borja Nicolás Pena Alvarado": 25,
    "Daniel Graña Rodríguez": 26
   },
-  "descargado": "2026-12-25T02:33"
+  "descargado": "2026-12-25T22:52"
  },
  {
   "id": "juvenil-b",
@@ -10091,7 +10091,7 @@ const EQUIPOS = [
    "Mauro Becerra Pérez": 21,
    "Rubén García Viñán": 22
   },
-  "descargado": "2026-12-24T21:19"
+  "descargado": "2026-12-25T22:51"
  },
  {
   "id": "cadete-c",
@@ -11645,7 +11645,7 @@ const EQUIPOS = [
    "Valentín Seijo Abeledo": 23,
    "David Insua Cambeiro": 24
   },
-  "descargado": "2026-12-25T02:32"
+  "descargado": "2026-12-25T22:51"
  },
  {
   "id": "infantil-a",
@@ -20190,7 +20190,7 @@ const EQUIPOS = [
    "Alan Díaz López": 4,
    "Noah Rawson-Higgins González": 16
   },
-  "descargado": "2026-12-24T21:19"
+  "descargado": "2026-12-25T22:51"
  },
  {
   "id": "benjamin-b",
@@ -20801,7 +20801,7 @@ const EQUIPOS = [
    "Sergio Rama Pena": 15,
    "Mateo Teijido Ceniceros": 13
   },
-  "descargado": "2026-12-25T02:32"
+  "descargado": "2026-12-25T22:52"
  },
  {
   "id": "prebenjamin-a",
