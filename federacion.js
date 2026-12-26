@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-26T09:55";
+const ACTUALIZADO = "2026-12-26T16:22";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -2095,7 +2095,7 @@ const EQUIPOS = [
     }
    }
   },
-  "descargado": "2026-12-25T22:51"
+  "descargado": "2026-12-26T16:21"
  },
  {
   "id": "juvenil-a",
@@ -10091,7 +10091,7 @@ const EQUIPOS = [
    "Mauro Becerra Pérez": 21,
    "Rubén García Viñán": 22
   },
-  "descargado": "2026-12-25T22:51"
+  "descargado": "2026-12-26T16:22"
  },
  {
   "id": "cadete-c",
@@ -11645,7 +11645,7 @@ const EQUIPOS = [
    "Valentín Seijo Abeledo": 23,
    "David Insua Cambeiro": 24
   },
-  "descargado": "2026-12-25T22:51"
+  "descargado": "2026-12-26T16:22"
  },
  {
   "id": "infantil-a",
@@ -15213,7 +15213,7 @@ const EQUIPOS = [
    "Joel Ruiz-Moyano Plaza": 23,
    "Lucas García Aldao": 24
   },
-  "descargado": "2026-12-25T17:44"
+  "descargado": "2026-12-26T16:21"
  },
  {
   "id": "infantil-d",
@@ -16221,7 +16221,7 @@ const EQUIPOS = [
    "Xalo Bendaña Castro": 21,
    "Iván Pena Barriga": 22
   },
-  "descargado": "2026-12-25T17:44"
+  "descargado": "2026-12-26T16:21"
  },
  {
   "id": "alevin-a",
@@ -20190,7 +20190,7 @@ const EQUIPOS = [
    "Alan Díaz López": 4,
    "Noah Rawson-Higgins González": 16
   },
-  "descargado": "2026-12-25T22:51"
+  "descargado": "2026-12-26T16:22"
  },
  {
   "id": "benjamin-b",
