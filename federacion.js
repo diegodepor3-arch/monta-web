@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-27T07:12";
+const ACTUALIZADO = "2026-12-27T14:33";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -2125,7 +2125,6 @@ const EQUIPOS = [
    "Iker Rozada Gutiérrez",
    "Andrés Sande Rodríguez",
    "Alberto Santos Fraga",
-   "Baye Maguette Sene Díaz-Castroverde",
    "Yassine Zougatt Bouthraouqt"
   ],
   "entrenadores": [
@@ -4075,7 +4074,7 @@ const EQUIPOS = [
    "Borja Nicolás Pena Alvarado": 25,
    "Daniel Graña Rodríguez": 26
   },
-  "descargado": "2026-12-26T20:51"
+  "descargado": "2026-12-27T14:32"
  },
  {
   "id": "juvenil-b",
@@ -11645,7 +11644,7 @@ const EQUIPOS = [
    "Valentín Seijo Abeledo": 23,
    "David Insua Cambeiro": 24
   },
-  "descargado": "2026-12-26T16:22"
+  "descargado": "2026-12-27T14:31"
  },
  {
   "id": "infantil-a",
@@ -12816,7 +12815,7 @@ const EQUIPOS = [
    "Jacobo Rodríguez Canedo": 22,
    "Adrián Ríos Naya": 23
   },
-  "descargado": "2026-12-26T20:52"
+  "descargado": "2026-12-27T14:32"
  },
  {
   "id": "infantil-b",
@@ -14038,7 +14037,7 @@ const EQUIPOS = [
    "Pablo Piñón Arévalo": 21,
    "Alejandro Ramil Vázquez": 22
   },
-  "descargado": "2026-12-26T20:52"
+  "descargado": "2026-12-27T14:33"
  },
  {
   "id": "infantil-c",
@@ -20190,7 +20189,7 @@ const EQUIPOS = [
    "Alan Díaz López": 4,
    "Noah Rawson-Higgins González": 16
   },
-  "descargado": "2026-12-26T16:22"
+  "descargado": "2026-12-27T14:32"
  },
  {
   "id": "benjamin-b",
@@ -20801,7 +20800,7 @@ const EQUIPOS = [
    "Sergio Rama Pena": 15,
    "Mateo Teijido Ceniceros": 13
   },
-  "descargado": "2026-12-26T20:51"
+  "descargado": "2026-12-27T14:32"
  },
  {
   "id": "prebenjamin-a",
