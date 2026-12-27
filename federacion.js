@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-27T00:44";
+const ACTUALIZADO = "2026-12-27T07:12";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -2095,7 +2095,7 @@ const EQUIPOS = [
     }
    }
   },
-  "descargado": "2026-12-26T16:21"
+  "descargado": "2026-12-27T07:11"
  },
  {
   "id": "juvenil-a",
@@ -8574,7 +8574,7 @@ const EQUIPOS = [
    "Alejandro Sánchez Gallego": 22,
    "Dmytro Romashkevych": 23
   },
-  "descargado": "2026-12-26T09:55"
+  "descargado": "2026-12-27T07:11"
  },
  {
   "id": "cadete-b",
@@ -10091,7 +10091,7 @@ const EQUIPOS = [
    "Mauro Becerra Pérez": 21,
    "Rubén García Viñán": 22
   },
-  "descargado": "2026-12-26T16:22"
+  "descargado": "2026-12-27T07:12"
  },
  {
   "id": "cadete-c",
@@ -15213,7 +15213,7 @@ const EQUIPOS = [
    "Joel Ruiz-Moyano Plaza": 23,
    "Lucas García Aldao": 24
   },
-  "descargado": "2026-12-26T16:21"
+  "descargado": "2026-12-27T07:11"
  },
  {
   "id": "infantil-d",
@@ -16221,7 +16221,7 @@ const EQUIPOS = [
    "Xalo Bendaña Castro": 21,
    "Iván Pena Barriga": 22
   },
-  "descargado": "2026-12-26T16:21"
+  "descargado": "2026-12-27T07:12"
  },
  {
   "id": "alevin-a",
@@ -19574,7 +19574,7 @@ const EQUIPOS = [
    "Manuel Aydillo González": 16,
    "Óscar Aydillo González": 17
   },
-  "descargado": "2026-12-26T09:54"
+  "descargado": "2026-12-27T07:10"
  },
  {
   "id": "benjamin-c",
