@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-31T02:41";
+const ACTUALIZADO = "2026-12-31T10:50";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -11644,7 +11644,7 @@ const EQUIPOS = [
    "Valentín Seijo Abeledo": 23,
    "David Insua Cambeiro": 24
   },
-  "descargado": "2026-12-29T23:35"
+  "descargado": "2026-12-31T10:48"
  },
  {
   "id": "infantil-a",
@@ -12814,7 +12814,7 @@ const EQUIPOS = [
    "Jacobo Rodríguez Canedo": 22,
    "Adrián Ríos Naya": 23
   },
-  "descargado": "2026-12-30T15:04"
+  "descargado": "2026-12-31T10:49"
  },
  {
   "id": "infantil-b",
@@ -14036,7 +14036,7 @@ const EQUIPOS = [
    "Pablo Piñón Arévalo": 21,
    "Alejandro Ramil Vázquez": 22
   },
-  "descargado": "2026-12-30T15:05"
+  "descargado": "2026-12-31T10:49"
  },
  {
   "id": "infantil-c",
@@ -15645,8 +15645,6 @@ const EQUIPOS = [
   "competicion": "Infantil - 3ª Futgal · A Coruña | G2",
   "urlClasificacion": "https://www.futgal.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=26991315&codcompeticion=26991304",
   "escudos": {
-   "ATLETICO SAN PEDRO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000808127_San_Pedro.jpg",
-   "CLUB ROSALÍA MERA \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001008004_ROSALIA_MERA_ESCUDO_GRANDE.jpg",
    "COMPAÑIA DE MARIA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0012079561_Logo_Nuevo.png",
    "RELÁMPAGO S. D. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000894509_Escudo.PNG",
    "CORUÑA ARBOCO C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001103292_escudo_rfgf.jpg",
@@ -15655,6 +15653,8 @@ const EQUIPOS = [
    "SP CORUÑES SDC \"C\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000801946_escudo-4154.jpg",
    "C. D. CALASANZ \"D\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001120003_escudo_calasanz.jpg",
    "COLEGIO LICEO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000798377_Logo_Liceo_FONDO_BLANCO_sin_margen.jpg",
+   "ATLETICO SAN PEDRO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000808127_San_Pedro.jpg",
+   "CLUB ROSALÍA MERA \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001008004_ROSALIA_MERA_ESCUDO_GRANDE.jpg",
    "ONCE CABALLEROS C.F \"C\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000601679_ONCECAB.jpg",
    "SPORTING CAMBRE \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000801589_ESCUDO_ESPORTING_CAMBRE.jpg",
    "UNION CAMPESTRE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000645928_escudo_grande_(1).jpg",
@@ -16219,7 +16219,7 @@ const EQUIPOS = [
    "Xalo Bendaña Castro": 21,
    "Iván Pena Barriga": 22
   },
-  "descargado": "2026-12-29T23:35"
+  "descargado": "2026-12-31T10:49"
  },
  {
   "id": "alevin-a",
@@ -20188,7 +20188,7 @@ const EQUIPOS = [
    "Alan Díaz López": 4,
    "Noah Rawson-Higgins González": 16
   },
-  "descargado": "2026-12-30T15:05"
+  "descargado": "2026-12-31T10:50"
  },
  {
   "id": "benjamin-b",
@@ -20799,7 +20799,7 @@ const EQUIPOS = [
    "Sergio Rama Pena": 15,
    "Mateo Teijido Ceniceros": 13
   },
-  "descargado": "2026-12-30T15:05"
+  "descargado": "2026-12-31T10:50"
  },
  {
   "id": "prebenjamin-a",
