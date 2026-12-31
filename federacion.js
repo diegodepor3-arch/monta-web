@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-30T21:21";
+const ACTUALIZADO = "2026-12-31T02:41";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -2095,7 +2095,7 @@ const EQUIPOS = [
     }
    }
   },
-  "descargado": "2026-12-29T17:59"
+  "descargado": "2026-12-31T02:39"
  },
  {
   "id": "juvenil-a",
@@ -4074,7 +4074,7 @@ const EQUIPOS = [
    "Borja Nicolás Pena Alvarado": 25,
    "Daniel Graña Rodríguez": 26
   },
-  "descargado": "2026-12-29T23:35"
+  "descargado": "2026-12-31T02:41"
  },
  {
   "id": "juvenil-b",
@@ -8573,7 +8573,7 @@ const EQUIPOS = [
    "Alejandro Sánchez Gallego": 22,
    "Dmytro Romashkevych": 23
   },
-  "descargado": "2026-12-29T17:59"
+  "descargado": "2026-12-31T02:39"
  },
  {
   "id": "cadete-b",
@@ -10090,7 +10090,7 @@ const EQUIPOS = [
    "Mauro Becerra Pérez": 21,
    "Rubén García Viñán": 22
   },
-  "descargado": "2026-12-29T23:34"
+  "descargado": "2026-12-31T02:40"
  },
  {
   "id": "cadete-c",
@@ -15211,7 +15211,7 @@ const EQUIPOS = [
    "Joel Ruiz-Moyano Plaza": 23,
    "Lucas García Aldao": 24
   },
-  "descargado": "2026-12-29T23:34"
+  "descargado": "2026-12-31T02:40"
  },
  {
   "id": "infantil-d",
@@ -19572,7 +19572,7 @@ const EQUIPOS = [
    "Manuel Aydillo González": 16,
    "Óscar Aydillo González": 17
   },
-  "descargado": "2026-12-29T23:34"
+  "descargado": "2026-12-31T02:40"
  },
  {
   "id": "benjamin-c",
