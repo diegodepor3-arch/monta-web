@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2027-01-02T03:29";
+const ACTUALIZADO = "2027-01-02T11:28";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -5577,7 +5577,7 @@ const EQUIPOS = [
    "Sebastián Andrés Balza Aguilera": 22,
    "Roi Lago Suárez": 23
   },
-  "descargado": "2027-01-01T16:42"
+  "descargado": "2027-01-02T11:27"
  },
  {
   "id": "juvenil-c",
@@ -6983,7 +6983,7 @@ const EQUIPOS = [
    "Pedro Antón Costas": 18,
    "Daniel Dopico García": 21
   },
-  "descargado": "2027-01-01T16:43"
+  "descargado": "2027-01-02T11:28"
  },
  {
   "id": "cadete-a",
@@ -14036,7 +14036,7 @@ const EQUIPOS = [
    "Pablo Piñón Arévalo": 21,
    "Alejandro Ramil Vázquez": 22
   },
-  "descargado": "2027-01-01T08:15"
+  "descargado": "2027-01-02T11:27"
  },
  {
   "id": "infantil-c",
@@ -15363,12 +15363,12 @@ const EQUIPOS = [
    },
    {
     "equipo": "CLUB ROSALÍA MERA \"B\"",
-    "pts": 6,
-    "pj": 10,
-    "g": 2,
+    "pts": 9,
+    "pj": 11,
+    "g": 3,
     "e": 0,
     "p": 8,
-    "gf": 13,
+    "gf": 15,
     "gc": 54,
     "propio": false
    },
@@ -15386,12 +15386,12 @@ const EQUIPOS = [
    {
     "equipo": "ATLETICO SAN PEDRO \"B\"",
     "pts": 3,
-    "pj": 10,
+    "pj": 11,
     "g": 1,
     "e": 0,
-    "p": 9,
+    "p": 10,
     "gf": 10,
-    "gc": 53,
+    "gc": 55,
     "propio": false
    },
    {
@@ -16219,7 +16219,7 @@ const EQUIPOS = [
    "Xalo Bendaña Castro": 21,
    "Iván Pena Barriga": 22
   },
-  "descargado": "2027-01-01T08:15"
+  "descargado": "2027-01-02T11:27"
  },
  {
   "id": "alevin-a",
@@ -20188,7 +20188,7 @@ const EQUIPOS = [
    "Alan Díaz López": 4,
    "Noah Rawson-Higgins González": 16
   },
-  "descargado": "2027-01-01T16:42"
+  "descargado": "2027-01-02T11:27"
  },
  {
   "id": "benjamin-b",
@@ -20799,7 +20799,7 @@ const EQUIPOS = [
    "Sergio Rama Pena": 15,
    "Mateo Teijido Ceniceros": 13
   },
-  "descargado": "2027-01-01T16:42"
+  "descargado": "2027-01-02T11:28"
  },
  {
   "id": "prebenjamin-a",
